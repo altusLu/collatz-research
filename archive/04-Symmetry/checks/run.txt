@@ -1,0 +1,4 @@
+negative offset cycle minimum=1, length=1
+negative offset cycle minimum=5, length=3
+negative offset cycle minimum=17, length=11
+Enumerated integers 1 to 268435456 for +1 and -1. Scaled height classification for +11.

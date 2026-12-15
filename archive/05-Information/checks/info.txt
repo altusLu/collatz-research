@@ -1,0 +1,4 @@
+sign 1 simple length <= 442, smallest unsaturated-parent distance to 0.06 0.00453852
+sign 1, last n=33554432. OK
+sign -1 simple length <= 459, smallest unsaturated-parent distance to 0.06 5.34799e-10
+sign -1, last n=33554432. OK

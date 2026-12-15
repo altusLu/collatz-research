@@ -1,0 +1,7 @@
+witness 3 length 1 product 9/8 next 4
+witness 5 length 1 product 15/14 next 7
+witness 17 length 11 product 2187/2048 next 17
+witness 85 length 15 product 557685/524288 next 16
+K 14 low starts without target 347 max bound 15605/262144 0.059528350830078125 at 127 length 14
+K 15 low starts without target 329 max bound 48185099/805044224 0.059853977661729056 at 127 length 14
+positive, K<=15, avoiding 5 below 128 [1, 2, 4, 8, 16, 21, 32, 42, 64, 75, 84, 85, 113] max product 64/63

@@ -1,0 +1,6 @@
+﻿local,mode,original,lines,original_sha256,local_sha256,note
+assets/25-Inverse/carry.md,reviewed,25-Inverse/carry.md,1-270,5c5aafca9a5c87fe32d19a2e8e836a4b84df59ba955cbc5b9618d0eaa507e274,be6c0795d4a21d154d8c0eeb52a16bfd3882a6127073fd26d77df6dc4cff5a3f,T566–T567 · 第 1 至 7 节。公开版校订，原始行号沿用源稿
+assets/25-Inverse/checks/Tree.lean,original,25-Inverse/checks/Tree.lean,,6b77793bb1f1f60d9a5b6904ed56f76cc1231b0ef78dfc0edd98ab9258b36955,6b77793bb1f1f60d9a5b6904ed56f76cc1231b0ef78dfc0edd98ab9258b36955,逐字节保留
+assets/25-Inverse/checks/carry.py,original,25-Inverse/checks/carry.py,,9ed58a934ea2c567e99e89c62f3442b11db04e3745f086828f2b65bb719e9b66,9ed58a934ea2c567e99e89c62f3442b11db04e3745f086828f2b65bb719e9b66,逐字节保留
+assets/25-Inverse/moments.md,reviewed,25-Inverse/moments.md,1-196,e89afbb4402240a571621b7715871afc796e1a9494d01a684f89ff0e7031264e,b512fc5396fce2e78c623cbf33bbb79e8dae6b1c999c3ddcbfdec727ac93355e,原稿正文，调整导航。公开版校订，原始行号沿用源稿
+assets/25-Inverse/checks/topic.py,functions,25-Inverse/checks/audit.py,"109-110,113-118,121-127,130-137,140-156,159-221,457-475",68660d17b674f0ee9d1208b53cfff4a8aa6d28bdd8064627c7cab6b98685aaec,2ce79bbcfb4e3f4dafe39a87e0f859d81f61b836b063b61c5f0bcc0ba9c2dd60,按专题摘取原函数，另写入口

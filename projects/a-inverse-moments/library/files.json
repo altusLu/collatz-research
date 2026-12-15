@@ -1,0 +1,233 @@
+{
+  "format": "collatz-edition-1",
+  "snapshot": "2026-12-15",
+  "source_manifest_sha256": "80f4ff187b27b148185131837ca96b1daa761709f7f2a10196fe422812cf53a2",
+  "key": "A",
+  "name": "a-inverse-moments",
+  "title": "固定奇步数的逆树矩谱",
+  "tagline": "一般奇素数乘子下的实阶矩、极大列与近极大列计数",
+  "accent": "#21624f",
+  "groups": [
+    {
+      "title": "固定列与极值",
+      "ids": [
+        "T564",
+        "T565"
+      ]
+    }
+  ],
+  "primary": [
+    "T564",
+    "T565"
+  ],
+  "tracks": [
+    {
+      "id": "T564",
+      "status": "库内已推",
+      "claim": "XXV 固定奇步数矩谱　式 (1526)–(1529) 奇素数乘子下各非负实阶矩和非空列数的指数",
+      "needs": "无",
+      "limit": "完整周期平均。三进制几何权正矩及双 KL 与既有预印本重合。",
+      "path": "25-Inverse/moments.md",
+      "tier": "main",
+      "local": "assets/25-Inverse/moments.md"
+    },
+    {
+      "id": "T565",
+      "status": "库内已推",
+      "claim": "XXV 大列计数　式 (1530)–(1531) 最大列、接近最大值的列数和指数上尾",
+      "needs": "无",
+      "limit": "先对深度取极限，再令指数容差趋零。",
+      "path": "25-Inverse/moments.md",
+      "tier": "main",
+      "local": "assets/25-Inverse/moments.md"
+    },
+    {
+      "id": "T380",
+      "status": "库内已推",
+      "claim": "XXIV 三进制卷积与条件熵　式 (984)–(986) 若指数多的平移只损失次指数因子，一批正比例的长位块须接近满熵",
+      "needs": "无",
+      "limit": "给重加权的联合律使用两个相对熵。",
+      "path": "24-Occupation/digit-convolution.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T328",
+      "review": "在联合律下同时记两份熵成本，供卷积集中的反证。",
+      "equations": "(984)–(986)",
+      "tier": "support",
+      "local": "assets/24-Occupation/digit-convolution.md"
+    },
+    {
+      "id": "T381",
+      "status": "库内已推",
+      "claim": "XXIV 混合范数与整数逆字　式 (987)–(990) 把固定位置的满熵块改成一次和，只付相对熵和位熵缺额",
+      "needs": "无",
+      "limit": "位块按低位先读，仿射单位保持范数。",
+      "path": "24-Occupation/digit-norms.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T380",
+      "review": "混合范数把满熵块的好处传给整数逆字，尚未给截断列的概率。",
+      "equations": "(987)–(990)",
+      "tier": "support",
+      "local": "assets/24-Occupation/digit-norms.md"
+    },
+    {
+      "id": "T382",
+      "status": "库内已推",
+      "claim": "XXIV 全部完整列矩的指数　式 (991)–(994) 任意固定奇步权及大于一的矩，增长率取平均下界与单字下界的较大者",
+      "needs": "无",
+      "limit": "完整三进制周期，未假定截断目标的均匀性。",
+      "path": "24-Occupation/digit-pressure.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T381",
+      "review": "求出整周期所有固定高阶矩指数，不得把整周期平均移到稀疏小目标。",
+      "equations": "(991)–(994)",
+      "tier": "support",
+      "local": "assets/24-Occupation/digit-pressure.md"
+    },
+    {
+      "id": "T383",
+      "status": "库内已推",
+      "claim": "XXIV 配对指数及最大原像数　式 (995)–(997) 配对增长常数恰为 2/3 加 1/√3，最大原像数的增长常数为 4/3",
+      "needs": "无",
+      "limit": "确定指数，未确定次指数因子。",
+      "path": "24-Occupation/pair-exponent.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T382",
+      "review": "获得配对和最大列精确指数，高源能删，临界以下还要别的控制。",
+      "equations": "(995)–(997)",
+      "tier": "support",
+      "local": "assets/24-Occupation/pair-exponent.md"
+    },
+    {
+      "id": "T384",
+      "status": "库内已推",
+      "claim": "XXIV 指定奇步数的最大列　式 (998)–(999) 任意奇步比例的最大列指数在三分之一处分段",
+      "needs": "无",
+      "limit": "高奇步一侧由连续奇步实现，不能据此推论低目标。",
+      "path": "24-Occupation/digit-maximum.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T382",
+      "review": "固定奇步比例后区分平均支和单字支，高支极值来自大目标。",
+      "equations": "(998)–(999)",
+      "tier": "support",
+      "local": "assets/24-Occupation/digit-maximum.md"
+    }
+  ],
+  "tests": [
+    "assets/25-Inverse/checks/topic.py",
+    "independent.py"
+  ],
+  "lean": true,
+  "reader": {
+    "formulas": 840,
+    "blocks": 59,
+    "tags": 22,
+    "pages": 12
+  },
+  "files": [
+    {
+      "path": "BERGMAN.md",
+      "bytes": 3341,
+      "sha256": "40ab20e9dc70fac16443b2ace0a1d3305554aa5d78b2df00229440af503d164a"
+    },
+    {
+      "path": "CHECKS.md",
+      "bytes": 1674,
+      "sha256": "ce86d742c4313b3797b6d55cf5cd031be284f0fbc98ed92dbf1de15975b206d1"
+    },
+    {
+      "path": "NOTE.en.md",
+      "bytes": 2720,
+      "sha256": "3790ad7e88b7e30feeb3aeff0857e33fc2ff7aa85ad36fd189fa598d27cc0fd1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2575,
+      "sha256": "755d1a11e2ba55033048e8395e91734a67bc70060955aebc03b0e6e5c69664df"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 5821,
+      "sha256": "655d86a6259e721b22e35e293cca287218b1f0779bda6d54e82a787b7e4fdf89"
+    },
+    {
+      "path": "TRACKS.md",
+      "bytes": 2040,
+      "sha256": "194269d9226ec5762e1f936cb241942f4306ff20e585c09fafdd2201f075b9b7"
+    },
+    {
+      "path": "assets/24-Occupation/digit-convolution.md",
+      "bytes": 5741,
+      "sha256": "39ab15dd28b90638aca393d96a981981fc10aa9b4c011213258c1bd2b46e36ff"
+    },
+    {
+      "path": "assets/24-Occupation/digit-maximum.md",
+      "bytes": 1963,
+      "sha256": "bf8d75527901f4b4246683aa3ec76c2e55aa004692b25edb4dc5e18ce10972fa"
+    },
+    {
+      "path": "assets/24-Occupation/digit-norms.md",
+      "bytes": 4130,
+      "sha256": "ff54a8a47b94fd6855c2bc0a1e6d12bf39f5c035328ea4889c5d665114ac1707"
+    },
+    {
+      "path": "assets/24-Occupation/digit-pressure.md",
+      "bytes": 4071,
+      "sha256": "271f5d691f0d29d2e72a5b56a3a489a88ea9e43fc473f6d4b91d9e9a2496c593"
+    },
+    {
+      "path": "assets/24-Occupation/pair-exponent.md",
+      "bytes": 2324,
+      "sha256": "fd78da755983daf8ff106ab53cfbe0309db5f6512db5c81f0500d483fcb85939"
+    },
+    {
+      "path": "assets/25-Inverse/checks/Tree.lean",
+      "bytes": 35346,
+      "sha256": "6b77793bb1f1f60d9a5b6904ed56f76cc1231b0ef78dfc0edd98ab9258b36955"
+    },
+    {
+      "path": "assets/25-Inverse/checks/topic.py",
+      "bytes": 6097,
+      "sha256": "083c104a2a904200347714a0343f302fe5d8ba3d489c6e9ea8375cda7ce655b7"
+    },
+    {
+      "path": "assets/25-Inverse/moments.md",
+      "bytes": 17979,
+      "sha256": "494af226d4207cdfc49666b2356249d836d89637eb7925337179964ce4490fbb"
+    },
+    {
+      "path": "independent.py",
+      "bytes": 4081,
+      "sha256": "ae819bf56fc10e7cb9101774b6bbbb42532e9f5fcad3d72295ab9cc02199a0d1"
+    },
+    {
+      "path": "index.html",
+      "bytes": 454836,
+      "sha256": "48426f75de312bfaadaa0409517dadf65898b284c2b5555d628c26fdad7adc34"
+    },
+    {
+      "path": "library/references.csv",
+      "bytes": 174,
+      "sha256": "0799c9aa07a0fd93411e49d8845ccb452d2b0a2ce412f58d8291e5e9eadb3649"
+    },
+    {
+      "path": "library/sources.csv",
+      "bytes": 2036,
+      "sha256": "33a0d93adafd6624c453ab6a1d531c60f87497a8942243617439d31bb0ddff6f"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 5508,
+      "sha256": "fb8211a87f4d99c05f4ce4d748c2fe22e7fd4117d637630c37ead5b10ffc1e48"
+    }
+  ]
+}

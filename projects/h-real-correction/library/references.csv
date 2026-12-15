@@ -1,0 +1,12 @@
+﻿source,line,label,original_target,original_sha256
+24-Occupation/clock48.md,83,总览,24-Occupation/README.md,7bd6c9ba366d69c453db5841fcc7b2df8713b24d2e97308b0e722a9cdd1a4b27
+24-Occupation/cycles.md,73,T124,24-Occupation/increment.md,76c9e743e15ed99bbaf8dda2ca2446bda524ebfcfc2ccf0a3b41268a0774db62
+24-Occupation/cycles.md,73,式 (220),22-Balance/limits.md,c597539a8a745b69a00d7e52cd45aab4b9c83d5f7c57495cab57e6d505f62054
+24-Occupation/cycles.md,82,T111,24-Occupation/interval.md,d7812ce105549ac3034aaaa3a7e5af840c0114e477b7e56894f8fc2c8accf1bd
+24-Occupation/fibres.md,20,T116 的 $\mathcal D_n$,24-Occupation/overlap.md,b8cd95bec63ee4737726322b8cab6375c346ed746a2599d9b8909bc774add17b
+24-Occupation/fibres.md,56,下一页,24-Occupation/pressure.md,7c8249995f9e88ce864a21e7cb9a1a467828bdd44efd2b6455aee7fb2d970409
+24-Occupation/grid.md,82,程序,24-Occupation/checks/grid.py,2a3ba0d2aa3c45cc4e5571131231a94dad4930d586f6a6e2b1866a73b0a1e674
+24-Occupation/grid.md,82,表,24-Occupation/checks/grid.csv,5f1543a3ce9d0ae07e6b4d091690744e61f6ca1941f9535cb4129370296e352f
+24-Occupation/reciprocal.md,11,式 (274),24-Occupation/interval.md,d7812ce105549ac3034aaaa3a7e5af840c0114e477b7e56894f8fc2c8accf1bd
+24-Occupation/reciprocal.md,69,整数与分数核验,24-Occupation/checks/reciprocal.py,83a112ef9ee2f94cb0b6a6b7b63c10f294ea3d49cb5214b99fe9b67a85867736
+24-Occupation/terminal-test.md,44,T541,24-Occupation/middle-test.md,3bdfab46fda70478a2dc36f120cf1716d054f0cc5253835e974e53ebb2a478cc

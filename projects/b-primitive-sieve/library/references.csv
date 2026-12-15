@@ -1,0 +1,5 @@
+﻿source,line,label,original_target,original_sha256
+23-Internal/separation.md,110,D,23-Internal/descent.md,8440acf4faef468c287db2a0f3024e003d5ac9c5b7e5cb049e01264d56c2799e
+24-Occupation/four-blocks.md,53,有理数核验,24-Occupation/checks/four.py,93358fa528b7f01a3f497828e424108e755fab3c2ba06ebe06f36dd1c9111099
+24-Occupation/two-primes.md,85,T107,23-Internal/descent.md,8440acf4faef468c287db2a0f3024e003d5ac9c5b7e5cb049e01264d56c2799e
+25-Inverse/sieve.md,112,证书,25-Inverse/checks/audit.py,68660d17b674f0ee9d1208b53cfff4a8aa6d28bdd8064627c7cab6b98685aaec

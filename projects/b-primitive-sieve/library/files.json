@@ -1,0 +1,348 @@
+{
+  "format": "collatz-edition-1",
+  "snapshot": "2026-12-15",
+  "source_manifest_sha256": "80f4ff187b27b148185131837ca96b1daa761709f7f2a10196fe422812cf53a2",
+  "key": "B",
+  "name": "b-primitive-sieve",
+  "title": "两端同余与本原频率筛",
+  "tagline": "固定同一时限，比较四块与十四块坏点计数的适用范围",
+  "accent": "#994224",
+  "groups": [
+    {
+      "title": "两个时限",
+      "ids": [
+        "T570"
+      ]
+    },
+    {
+      "title": "四块筛的整数证书",
+      "ids": [
+        "T503",
+        "T504",
+        "T505",
+        "T506"
+      ]
+    }
+  ],
+  "primary": [
+    "T570",
+    "T503",
+    "T504",
+    "T505",
+    "T506"
+  ],
+  "tracks": [
+    {
+      "id": "T570",
+      "status": "库内已推",
+      "claim": "XXV 两种时限的筛法　式 (1542)–(1545) 复核四块筛，十四块在 m+⌊m/14⌋ 步的坏点节省超过 0.0536184",
+      "needs": "无",
+      "limit": "固定偏移。双素数间距的充分大门槛未有效化。",
+      "path": "25-Inverse/sieve.md",
+      "tier": "main",
+      "local": "assets/25-Inverse/sieve.md"
+    },
+    {
+      "id": "T503",
+      "status": "库内已推",
+      "claim": "XXIV 只计单位频率　式 (1343)–(1345) 四次和按本层新增频率递推，一层的有限比较给全长度的幂次",
+      "needs": "无",
+      "limit": "两个短段的因子并不相同。",
+      "path": "24-Occupation/primitive.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T419",
+      "review": "只计本层新增频率避免重复，短段常数须分开。",
+      "equations": "(1343)–(1345)",
+      "tier": "main",
+      "local": "assets/24-Occupation/primitive.md"
+    },
+    {
+      "id": "T504",
+      "status": "库内已推",
+      "claim": "XXIV 整数卷积　式 (1346)–(1348) 用四个整数环和总质量余量估计单位频率的四次和",
+      "needs": "无",
+      "limit": "不能以各项下界直接相减。",
+      "path": "24-Occupation/primitive-ring.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T503",
+      "review": "用整数卷积给单位频率上界，保留反向取整安全量。",
+      "equations": "(1346)–(1348)",
+      "tier": "main",
+      "local": "assets/24-Occupation/primitive-ring.md"
+    },
+    {
+      "id": "T505",
+      "status": "库内已推",
+      "claim": "XXIV 短前缀分成四块　式 (1349)–(1351) 前三块允许同时从两端计数，末块只付完整二进制低位",
+      "needs": "无",
+      "limit": "须保留原字两端的同一组位置。",
+      "path": "24-Occupation/primitive-cut.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T427",
+      "review": "两端计数须共用位置，末块只读可用低位。",
+      "equations": "(1349)–(1351)",
+      "tier": "main",
+      "local": "assets/24-Occupation/primitive-cut.md"
+    },
+    {
+      "id": "T506",
+      "status": "库内已推",
+      "claim": "XXIV 新四块指数　式 (1352)–(1354) 二进制 22 位与三进制 17 位的表给速率入口计数超过 0.06603 的节省",
+      "needs": "无",
+      "limit": "实际长字门槛仍非显式。",
+      "path": "24-Occupation/primitive-test.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T427",
+      "review": "提高速率入口指数节省到0.06603以上，起效长字门槛未显式。",
+      "equations": "(1352)–(1354)",
+      "tier": "main",
+      "local": "assets/24-Occupation/primitive-test.md"
+    },
+    {
+      "id": "T154",
+      "status": "库内已推",
+      "claim": "XXIV 有理点指数引理　式 (406)–(408) 用广义朗斯基行列式推导本项目需要的序列形式",
+      "needs": "无",
+      "limit": "次数与高度具有明确分离条件。",
+      "path": "24-Occupation/index-lemma.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T108",
+      "review": "为两素数估计准备高度分离引理，不能推出整数轨道归属。",
+      "equations": "(406)–(408)",
+      "tier": "support",
+      "local": "assets/24-Occupation/index-lemma.md"
+    },
+    {
+      "id": "T155",
+      "status": "库内已推",
+      "claim": "XXIV 两个素数　式 (409)–(411) 由整数辅助多项式证明 X，回接 (263)",
+      "needs": "无",
+      "limit": "仅证所用的特例，不给有效门槛。",
+      "path": "24-Occupation/two-primes.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T154",
+      "review": "以库内特例替换外部X的依赖，门槛非有效，直接收益在短区间估计。",
+      "equations": "(409)–(411)",
+      "tier": "support",
+      "local": "assets/24-Occupation/two-primes.md"
+    },
+    {
+      "id": "T420",
+      "status": "库内已推",
+      "claim": "XXIV 四块速率筛　式 (1106)–(1108) 在切口两侧换权并从低位检验整个分子，不下降计数节省超过 0.06201",
+      "needs": "无",
+      "limit": "须读满位数加其三分之一，双素数门槛非有效。",
+      "path": "24-Occupation/four-blocks.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T419",
+      "review": "改进不下降计数的节省，作用于入口筛，不是全程同幅节省。",
+      "equations": "(1106)–(1108)",
+      "tier": "support",
+      "local": "assets/24-Occupation/four-blocks.md"
+    },
+    {
+      "id": "T427",
+      "status": "库内已推",
+      "claim": "XXIV 按字选择切点　式 (1122)–(1123) 原有位数切成三块，后加一块读满，局部筛的节省超过十六分之一",
+      "needs": "无",
+      "limit": "时限较长且双素数间距的起效门槛未数值化。",
+      "path": "24-Occupation/adjusted-sieve.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T420",
+      "review": "通过逐字选切点扩大入口筛的指数余量，不含后续位。",
+      "equations": "(1122)–(1123)",
+      "tier": "support",
+      "local": "assets/24-Occupation/adjusted-sieve.md"
+    },
+    {
+      "id": "T109",
+      "status": "库内已推",
+      "claim": "XXIII 坏点计数　由二维子空间定理的特例经十二块计数证明 D",
+      "needs": "无",
+      "limit": "只在 (263) 用 X。有限检查没有给出其渐近门槛。 T155 已回填 X。",
+      "path": "23-Internal/separation.md",
+      "tier": "support",
+      "local": "assets/23-Internal/separation.md"
+    }
+  ],
+  "tests": [
+    "assets/24-Occupation/checks/primitive.py",
+    "assets/25-Inverse/checks/topic.py",
+    "independent.py"
+  ],
+  "lean": false,
+  "reader": {
+    "formulas": 1075,
+    "blocks": 77,
+    "tags": 35,
+    "pages": 15
+  },
+  "files": [
+    {
+      "path": "CHECKS.md",
+      "bytes": 1766,
+      "sha256": "ebc95138ab4a6dcd8a7ad14a7d8ed922e7cf644fdb74d1ba388a696067943e94"
+    },
+    {
+      "path": "NOTE.en.md",
+      "bytes": 2470,
+      "sha256": "f3e4ce2bf212b68fcf7f274ed53ffae044b960928a12e1ee4fad0203ac71f5c4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2776,
+      "sha256": "c894bfd4ea19d9a08dd883b45730c584752e6e97e2f9b4785ad410e6c890f26b"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 8342,
+      "sha256": "12461533bfe686c36291f4526ce9cbaa61d1bf191881fd9a5e47d5d64c68ca76"
+    },
+    {
+      "path": "TRACKS.md",
+      "bytes": 2719,
+      "sha256": "228d25f214713a51b7babd377b8cb7778a128965f90be0da7d73102eb7c5f84b"
+    },
+    {
+      "path": "assets/23-Internal/separation.md",
+      "bytes": 8960,
+      "sha256": "c92901bb0ec6f95819f1a4bdfa5a7acc21066ab18a528411d7c78e6e57edccb9"
+    },
+    {
+      "path": "assets/24-Occupation/adjusted-sieve.md",
+      "bytes": 3945,
+      "sha256": "5eb6bef6f08801e7b2ce4199da855f0c18ae9dca83012a05dd4ade44cfb6073b"
+    },
+    {
+      "path": "assets/24-Occupation/checks/cycles.py",
+      "bytes": 6253,
+      "sha256": "a241780a64cdc91bd67e385de185c1b76d80751b5449becd7a50a77820c87cb0"
+    },
+    {
+      "path": "assets/24-Occupation/checks/primitive.cpp",
+      "bytes": 6133,
+      "sha256": "e5d85ba55e762205d1ea0585f37b7c4420799f4104234cd41a03b9469e056e8f"
+    },
+    {
+      "path": "assets/24-Occupation/checks/primitive.py",
+      "bytes": 5135,
+      "sha256": "bb6e9523a33121f1474b42abddf0ca1d103ea409cbc44e5f705cfc30db4132e1"
+    },
+    {
+      "path": "assets/24-Occupation/checks/primitive2_22.csv",
+      "bytes": 299,
+      "sha256": "c3a66b55a08e2f000ddb1db98a218c2b87c5b29e72f7bffafc98b7bc3049ee79"
+    },
+    {
+      "path": "assets/24-Occupation/checks/primitive2_8.csv",
+      "bytes": 297,
+      "sha256": "099867ee50c77e0c1a4c5a9117e485d167ee07dc456de24608c7aac260bbe771"
+    },
+    {
+      "path": "assets/24-Occupation/checks/primitive3_17.csv",
+      "bytes": 299,
+      "sha256": "b075c0ebc9ff391c3f83a7b34bbe031325f2002b2abb67ff1c09d3576e7b86b0"
+    },
+    {
+      "path": "assets/24-Occupation/checks/primitive3_6.csv",
+      "bytes": 295,
+      "sha256": "c177ca746b428a626ef02f08f33c09bfe782113fe0c89bde47b19c1b9dcce537"
+    },
+    {
+      "path": "assets/24-Occupation/checks/records.py",
+      "bytes": 5584,
+      "sha256": "6e16c4a5e22d39f92a987ed894408610b80755140929ff5958b3b4595f7cbd25"
+    },
+    {
+      "path": "assets/24-Occupation/checks/trit.py",
+      "bytes": 10178,
+      "sha256": "4aa59b3cbe983b6724f2e53b2a28f56d64c8ed7e2f29a7f043f030337f5a2b70"
+    },
+    {
+      "path": "assets/24-Occupation/four-blocks.md",
+      "bytes": 4522,
+      "sha256": "f105a080843555a4b40c073c1c4f701c2bf6391e27694619d96412fa64dff215"
+    },
+    {
+      "path": "assets/24-Occupation/index-lemma.md",
+      "bytes": 5054,
+      "sha256": "53a134a883c74c068067191dc12438b6525fafc9216c07fd52082f2271b46cfe"
+    },
+    {
+      "path": "assets/24-Occupation/primitive-cut.md",
+      "bytes": 4266,
+      "sha256": "7d50d83da1dc0ff40e3b2bf47aec0cb07a65049f825115aa88b5691266f8b410"
+    },
+    {
+      "path": "assets/24-Occupation/primitive-ring.md",
+      "bytes": 3880,
+      "sha256": "d0df8709f43704001ed68db95c6f0ea77535034e01af709850c0fed137ad3013"
+    },
+    {
+      "path": "assets/24-Occupation/primitive-test.md",
+      "bytes": 2809,
+      "sha256": "3088a0d5f4c66f11b512770b9c82324b70896329cf04c4afa51ad351f7e93a1f"
+    },
+    {
+      "path": "assets/24-Occupation/primitive.md",
+      "bytes": 3211,
+      "sha256": "8e34679dd5b8ee1073e78d703dd8d069edef0527f98b90a4ef2bac3efa447722"
+    },
+    {
+      "path": "assets/24-Occupation/two-primes.md",
+      "bytes": 5619,
+      "sha256": "208535920aabb2dbf800312faeef9d551710dde781c9cc7a4bce16ea94a4362b"
+    },
+    {
+      "path": "assets/25-Inverse/checks/topic.py",
+      "bytes": 3490,
+      "sha256": "3b2253577be2a300997a94ff3aa6ba4950375108c33c595b68c6db3f246661d1"
+    },
+    {
+      "path": "assets/25-Inverse/sieve.md",
+      "bytes": 17314,
+      "sha256": "ae30b37854b95bd46706af08c2003e0a2c2ca02f41dac6037b15cbf82af6c181"
+    },
+    {
+      "path": "independent.py",
+      "bytes": 5290,
+      "sha256": "a1ee50d961eecc1eabe492244a925a231fa12bf50d789b9d00fddc8e8cca30eb"
+    },
+    {
+      "path": "index.html",
+      "bytes": 595629,
+      "sha256": "0d40fb8b99188e6be1bf5d1de9c98c90598663841ed94d7a2ea8bece8a01b89e"
+    },
+    {
+      "path": "library/references.csv",
+      "bytes": 562,
+      "sha256": "03f7c32647bb745978e22d4b5b3df8954ed8370cf03a091af2b0d9d5269a1356"
+    },
+    {
+      "path": "library/sources.csv",
+      "bytes": 4798,
+      "sha256": "75d2d8cad245dd13075af9bf5ac6d2f63be37488db66c7316e2212dbdb64b313"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 5508,
+      "sha256": "fb8211a87f4d99c05f4ce4d748c2fe22e7fd4117d637630c37ead5b10ffc1e48"
+    }
+  ]
+}

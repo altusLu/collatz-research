@@ -1,0 +1,1 @@
+height cases=520192, nonleaf nodes=2788, additional outlier records=18

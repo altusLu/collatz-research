@@ -1,0 +1,4 @@
+direct orbit, 14/15-window and entropy checks OK 1 16384
+direct orbit, 14/15-window and entropy checks OK -1 16384
+unrounded survival <= grid ceiling for k=1..19
+CRT block tests 2835

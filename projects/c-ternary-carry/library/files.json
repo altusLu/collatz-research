@@ -1,0 +1,159 @@
+{
+  "format": "collatz-edition-1",
+  "snapshot": "2026-12-15",
+  "source_manifest_sha256": "80f4ff187b27b148185131837ca96b1daa761709f7f2a10196fe422812cf53a2",
+  "key": "C",
+  "name": "c-ternary-carry",
+  "title": "模 9 进位与固定奇步列",
+  "tagline": "相邻两位的方向损失，负幂延拓与普通映射的精确时长",
+  "accent": "#3c548d",
+  "groups": [
+    {
+      "title": "熵估计与逐目标下界",
+      "ids": [
+        "T566",
+        "T567"
+      ]
+    }
+  ],
+  "primary": [
+    "T566",
+    "T567"
+  ],
+  "tracks": [
+    {
+      "id": "T566",
+      "status": "库内已推",
+      "claim": "XXV 相邻两位的进位　式 (1532)–(1535) 几何参数在 0.2087 到 1/3 时条件卡方偏差可求和",
+      "needs": "无",
+      "limit": "几何间隔字空间。标量界有理数检查，解析证明待独立审阅。",
+      "path": "25-Inverse/carry.md",
+      "tier": "main",
+      "local": "assets/25-Inverse/carry.md"
+    },
+    {
+      "id": "T567",
+      "status": "库内已推",
+      "claim": "XXV 最小列与普通时长　式 (1536)–(1538) 单位目标固定奇步比例的一致指数与普通逆树指数底数 (3+√21)/6",
+      "needs": "无",
+      "limit": "用 T564、T565、T566。只控制指数，Lean 已核补步与时长换算，未核完整极限。",
+      "path": "25-Inverse/carry.md",
+      "tier": "main",
+      "local": "assets/25-Inverse/carry.md"
+    },
+    {
+      "id": "T564",
+      "status": "库内已推",
+      "claim": "XXV 固定奇步数矩谱　式 (1526)–(1529) 奇素数乘子下各非负实阶矩和非空列数的指数",
+      "needs": "无",
+      "limit": "完整周期平均。三进制几何权正矩及双 KL 与既有预印本重合。",
+      "path": "25-Inverse/moments.md",
+      "tier": "support",
+      "local": "assets/25-Inverse/moments.md"
+    },
+    {
+      "id": "T565",
+      "status": "库内已推",
+      "claim": "XXV 大列计数　式 (1530)–(1531) 最大列、接近最大值的列数和指数上尾",
+      "needs": "无",
+      "limit": "先对深度取极限，再令指数容差趋零。",
+      "path": "25-Inverse/moments.md",
+      "tier": "support",
+      "local": "assets/25-Inverse/moments.md"
+    }
+  ],
+  "tests": [
+    "assets/25-Inverse/checks/topic.py",
+    "assets/extra.py",
+    "independent.py"
+  ],
+  "lean": true,
+  "reader": {
+    "formulas": 917,
+    "blocks": 48,
+    "tags": 13,
+    "pages": 7
+  },
+  "files": [
+    {
+      "path": "CHECKS.md",
+      "bytes": 1770,
+      "sha256": "7e90a81ecd242b6b376106a23d3da2f9d59a877ac9087e4c214da4eb8dffadc2"
+    },
+    {
+      "path": "NOTE.en.md",
+      "bytes": 2715,
+      "sha256": "a421529152bffd1dacf52d708b8bf338ccd873e083c74d5c23f803b512db62b0"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2635,
+      "sha256": "31d60c94c864000b18684ba90ba5cb6c69691935392b73b233fb0b0acf447c27"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 7352,
+      "sha256": "c3e714520a75e296a42025950df634d6b3415bda33c7fa8fb92a649fd227d26f"
+    },
+    {
+      "path": "TRACKS.md",
+      "bytes": 1351,
+      "sha256": "b2cd78ab98d9b4b59a1d4c79ea77d87521c41675ec781397bc562315c20d27bf"
+    },
+    {
+      "path": "assets/25-Inverse/carry.md",
+      "bytes": 22015,
+      "sha256": "be6c0795d4a21d154d8c0eeb52a16bfd3882a6127073fd26d77df6dc4cff5a3f"
+    },
+    {
+      "path": "assets/25-Inverse/checks/Tree.lean",
+      "bytes": 35346,
+      "sha256": "6b77793bb1f1f60d9a5b6904ed56f76cc1231b0ef78dfc0edd98ab9258b36955"
+    },
+    {
+      "path": "assets/25-Inverse/checks/carry.py",
+      "bytes": 7649,
+      "sha256": "9ed58a934ea2c567e99e89c62f3442b11db04e3745f086828f2b65bb719e9b66"
+    },
+    {
+      "path": "assets/25-Inverse/checks/topic.py",
+      "bytes": 6176,
+      "sha256": "2ce79bbcfb4e3f4dafe39a87e0f859d81f61b836b063b61c5f0bcc0ba9c2dd60"
+    },
+    {
+      "path": "assets/25-Inverse/moments.md",
+      "bytes": 17868,
+      "sha256": "b512fc5396fce2e78c623cbf33bbb79e8dae6b1c999c3ddcbfdec727ac93355e"
+    },
+    {
+      "path": "assets/extra.py",
+      "bytes": 987,
+      "sha256": "014d5bbcd1770680a3e2013872c830d03eb5b29e0b3f6f0d72a3e55959c53ef2"
+    },
+    {
+      "path": "independent.py",
+      "bytes": 5009,
+      "sha256": "6662eb8a583844915985ad9dab80eb01209e7a2d90173e7677603a9a99954368"
+    },
+    {
+      "path": "index.html",
+      "bytes": 482171,
+      "sha256": "be3b832e1a2f5e6da933e347ef0a80e7faae1f4b87e8dfbb8f79cf06490c054f"
+    },
+    {
+      "path": "library/references.csv",
+      "bytes": 334,
+      "sha256": "91d5682dcb436ef03e015f1be6dc785487f8b7e152e719f7b8232fdda18ebc57"
+    },
+    {
+      "path": "library/sources.csv",
+      "bytes": 1335,
+      "sha256": "e982a4348046a36208a13269e9bf33fc3b165371e67d8a9454c233be89f5fb98"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 5508,
+      "sha256": "fb8211a87f4d99c05f4ce4d748c2fe22e7fd4117d637630c37ead5b10ffc1e48"
+    }
+  ]
+}

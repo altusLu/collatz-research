@@ -1,0 +1,1523 @@
+{
+  "format": "collatz-edition-1",
+  "snapshot": "2026-12-15",
+  "source_manifest_sha256": "80f4ff187b27b148185131837ca96b1daa761709f7f2a10196fe422812cf53a2",
+  "key": "F",
+  "name": "f-prefix-labels",
+  "title": "长前缀与分量标签",
+  "tagline": "跨类波动与类内分歧，单尺度极限和三组偏移对照",
+  "accent": "#5a4b89",
+  "groups": [
+    {
+      "title": "乘积律与单尺度极限",
+      "ids": [
+        "T205",
+        "T206"
+      ]
+    },
+    {
+      "title": "适用范围与有限核验",
+      "ids": [
+        "T208",
+        "T209"
+      ]
+    }
+  ],
+  "primary": [
+    "T205",
+    "T206",
+    "T208",
+    "T209"
+  ],
+  "tracks": [
+    {
+      "id": "T205",
+      "status": "库内已推",
+      "claim": "XXIV 分量乘积　式 (530)–(532) 同前缀两端的完整分量标签与前缀一起趋于乘积律",
+      "needs": "无",
+      "limit": "任一假设存在的固定非主分量会稳定共存。",
+      "path": "24-Occupation/prefix-labels.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T203",
+      "review": "证出类间均值趋同和固定分量正共存，直接推翻把类间方差当类内方差的路线。",
+      "equations": "(530)–(532)",
+      "tier": "main",
+      "local": "assets/24-Occupation/prefix-labels.md"
+    },
+    {
+      "id": "T206",
+      "status": "库内已推",
+      "claim": "XXIV 单尺度极限　式 (533)–(534) 原类内方差、T58 单尺度事件和 T77 第三档均趋向 p(1-p)",
+      "needs": "无",
+      "limit": "未证 p=1，跨类方差与类内方差要区分。",
+      "path": "24-Occupation/one-scale.md",
+      "relation": "明示全判据",
+      "role": "减少估计负担",
+      "family": "前缀与分歧",
+      "reference": "T205",
+      "review": "合并旧T28、T58与T77的目标，去掉第二尺度。三者不能再当三条独立证据。",
+      "equations": "(533)–(534)",
+      "tier": "main",
+      "local": "assets/24-Occupation/one-scale.md"
+    },
+    {
+      "id": "T208",
+      "status": "库内已推",
+      "claim": "XXIV 单位部分　式 (537)–(538) 三个对照系统指定两环在同前缀内的有向共存有正极限",
+      "needs": "无",
+      "limit": "排除偏移的非单位，仅对所列系统。",
+      "path": "24-Occupation/prefix-control.md",
+      "relation": "其他",
+      "role": "对照或反例",
+      "family": "—",
+      "reference": "T205",
+      "review": "在排除偏移的非单位后仍有确切正共存，给相同前缀机制的反例。",
+      "equations": "(537)–(538)",
+      "tier": "main",
+      "local": "assets/24-Occupation/prefix-control.md"
+    },
+    {
+      "id": "T209",
+      "status": "库内已推",
+      "claim": "XXIV 前缀实测　式 (539) 核对原长前缀的有向共存、乘积与方差至 29 位",
+      "needs": "无",
+      "limit": "正号使用主分量内的非平凡检验作数值对照。",
+      "path": "24-Occupation/prefix-data.md",
+      "relation": "其他",
+      "role": "有限核验",
+      "family": "—",
+      "reference": "T205",
+      "review": "一组有限前缀统计，正号的替代标签不是假想的永久非主分量。",
+      "equations": "(539)",
+      "tier": "main",
+      "local": "assets/24-Occupation/prefix-data.md"
+    },
+    {
+      "id": "T08",
+      "status": "库内已推",
+      "claim": "XI 第 2–4 节　大尺度上半区到小尺度下半区的耦合与两条乘积上界",
+      "needs": "无",
+      "limit": "两个余数在充分大尺度精确独立。不能对时钟匹配成功重新条件化。",
+      "path": "11-Foundations/conditional.md",
+      "tier": "support",
+      "local": "assets/11-Foundations/conditional.md"
+    },
+    {
+      "id": "T09",
+      "status": "库内已推",
+      "claim": "XI 第 5 节　上半区 5i 快捷步内到 1 的比例有固定正下界",
+      "needs": "无",
+      "limit": "用 C08 换算普通步，再做有界次翻倍。",
+      "path": "11-Foundations/conditional.md",
+      "tier": "support",
+      "local": "assets/11-Foundations/conditional.md"
+    },
+    {
+      "id": "T10",
+      "status": "库内已推",
+      "claim": "XI 的两个单向充分判据　双门槛或未汇合的两项和任一有零下极限，即排除反例",
+      "needs": "无",
+      "limit": "用 T08、T09。反向只用 A 和 S。单向指只看上半区先到的方向。",
+      "path": "11-Foundations/conditional.md",
+      "tier": "support",
+      "local": "assets/11-Foundations/conditional.md"
+    },
+    {
+      "id": "T12",
+      "status": "库内已推",
+      "claim": "XII 窗口审计　四种 XI 概率均等于同一终局分歧率加消失误差",
+      "needs": "无",
+      "limit": "只在分母有正下界的子列上推出条件未遇率趋于 1。短前缀乘积近似仅用 S。",
+      "path": "12-Diagnostics/inputs.md",
+      "tier": "support",
+      "local": "assets/12-Diagnostics/inputs.md"
+    },
+    {
+      "id": "T13",
+      "status": "库内已推",
+      "claim": "XII 符号对照　负号下两种 T11 概率和均有正下极限",
+      "needs": "无",
+      "limit": "J 推出两个符号的定时首次落点下界。仅有多个循环不够。",
+      "path": "12-Diagnostics/inputs.md",
+      "tier": "support",
+      "local": "assets/12-Diagnostics/inputs.md"
+    },
+    {
+      "id": "T19",
+      "status": "库内已推",
+      "claim": "XIII 任意截断　单中央组真实超时率沿一列趋零足以排除反例，可限制在固定三进制类",
+      "needs": "无",
+      "limit": "任意有限截断。单位等权版只用 P。不能换成一个随尺度缩小的指定余数。",
+      "path": "13-Branching/transfer.md",
+      "tier": "support",
+      "local": "assets/13-Branching/transfer.md"
+    },
+    {
+      "id": "T20",
+      "status": "库内已推",
+      "claim": "XIII 计权转移　中央组真实前缀分布逼近随机偏移，Z 与 V 对消失事件等价",
+      "needs": "无",
+      "limit": "任意随尺度变化的有界非负测试，给定余数后须使用同一抽样规则。概率大小可以不同。",
+      "path": "13-Branching/transfer.md",
+      "tier": "support",
+      "local": "assets/13-Branching/transfer.md"
+    },
+    {
+      "id": "T21",
+      "status": "库内已推",
+      "claim": "XIII 单组有限迟到　各中央组有限迟到率一致趋零，若全收敛则各组 Z 一致趋零",
+      "needs": "无",
+      "limit": "仅比较固定个数的时钟标签时只用 S、Q。仍须处理永久不达者。",
+      "path": "13-Branching/transfer.md",
+      "tier": "support",
+      "local": "assets/13-Branching/transfer.md"
+    },
+    {
+      "id": "T22",
+      "status": "库内已推",
+      "claim": "XIII 真实提升　逆树各层斜率和有统一正下界，自适应停时相对最佳固定层的增益有界",
+      "needs": "无",
+      "limit": "模 9 平均矩阵的谱半径为 1。单步最小行和不决定多步最坏值。",
+      "path": "13-Branching/inverse.md",
+      "tier": "support",
+      "local": "assets/13-Branching/inverse.md"
+    },
+    {
+      "id": "T23",
+      "status": "库内已推",
+      "claim": "XIII 侧支质量　反链倒数和上确界、充分深单层倒数和与分支上密度在统一常数内相当",
+      "needs": "无",
+      "limit": "不重复轨道。充分深的门槛可依赖分支，未证极限存在。",
+      "path": "13-Branching/inverse.md",
+      "tier": "support",
+      "local": "assets/13-Branching/inverse.md"
+    },
+    {
+      "id": "T24",
+      "status": "库内已推",
+      "claim": "XIII 慢速逃逸限制　主干与各分支最小奇数的倒数 q 次幂和对每个 q 大于 u 均收敛",
+      "needs": "无",
+      "limit": "仅强指数使用 T109。幂次 u 处有对数损失。不用 X 的范围见 T108。 T155 已回填 X。",
+      "path": "13-Branching/inverse.md",
+      "tier": "support",
+      "local": "assets/13-Branching/inverse.md"
+    },
+    {
+      "id": "T78",
+      "status": "库内已推",
+      "claim": "XXI 整数时钟　式 (167)–(169) 用整段前缀比较奇数步数和末点，得到时钟递推",
+      "needs": "无",
+      "limit": "不保留首位标签，真实轨道的后续位未假定独立。",
+      "path": "21-Clock/renewal.md",
+      "tier": "support",
+      "local": "assets/21-Clock/renewal.md"
+    },
+    {
+      "id": "T79",
+      "status": "库内已推",
+      "claim": "XXI 不变标签　式 (170)–(172) 给自然密度、积分及奇部倒数和的有界误差",
+      "needs": "无",
+      "limit": "有界误差针对积分，点态均值另给对数速率。",
+      "path": "21-Clock/renewal.md",
+      "tier": "support",
+      "local": "assets/21-Clock/renewal.md"
+    },
+    {
+      "id": "T80",
+      "status": "库内已推",
+      "claim": "XXI 有限迟到　式 (173)–(174) 将晚到但有限的时钟压至固定低区",
+      "needs": "无",
+      "limit": "先固定低区再放宽时限，没有给低区内的统一有效速率。",
+      "path": "21-Clock/renewal.md",
+      "tier": "support",
+      "local": "assets/21-Clock/renewal.md"
+    },
+    {
+      "id": "T84",
+      "status": "库内已推",
+      "claim": "XXI 两尺度耦合　式 (184)–(186) 同时校准两个边缘，保证完整前缀独立和不变标签高概率相同",
+      "needs": "无",
+      "limit": "按合格对等权。不能在成功条件下再次声明独立。",
+      "path": "21-Clock/coupling.md",
+      "tier": "support",
+      "local": "assets/21-Clock/coupling.md"
+    },
+    {
+      "id": "T85",
+      "status": "库内已推",
+      "claim": "XXI 第三档反向界　式 (187)–(188) 限制两端预测方差之和，得到两尺度下界与上界",
+      "needs": "无",
+      "limit": "式 (189) 排除零密度主分量与零密度反例另用 P。",
+      "path": "21-Clock/coupling.md",
+      "tier": "support",
+      "local": "assets/21-Clock/coupling.md"
+    },
+    {
+      "id": "T87",
+      "status": "库内已推",
+      "claim": "XXI 小目标模 3 和　式 (194)–(198) 首次到 1 的单层倒数和、小目标有符号和及算术和归一化后极限相同",
+      "needs": "无",
+      "limit": "式 (194) 无外部输入。尾界不能删除低区未认证质量。",
+      "path": "21-Clock/trace.md",
+      "tier": "support",
+      "local": "assets/21-Clock/trace.md"
+    },
+    {
+      "id": "T88",
+      "status": "库内已推",
+      "claim": "XXII 截点平均　式 (199)–(201) 将带权有符号和分成有限区间非负项、下一层扣除与仿射修正",
+      "needs": "无",
+      "limit": "用 T101 提供的 Q，经 (202) 返回原截断。",
+      "path": "22-Balance/kernel.md",
+      "tier": "support",
+      "local": "assets/22-Balance/kernel.md"
+    },
+    {
+      "id": "T89",
+      "status": "库内已推",
+      "claim": "XXII 相对计数　式 (203)–(205) 控制修正相对不达密度的比例，定位模 3 必须产生正偏差的范围",
+      "needs": "无",
+      "limit": "假想最小元足够大时成立，常数来自 T101、T103，未数值化。",
+      "path": "22-Balance/kernel.md",
+      "tier": "support",
+      "local": "assets/22-Balance/kernel.md"
+    },
+    {
+      "id": "T90",
+      "status": "库内已推",
+      "claim": "XXII 移动目标一致性　式 (206)–(207) 对变化的首次到达目标和末点测试给出有符号尾界",
+      "needs": "无",
+      "limit": "一般末点检验须有足够缓冲步数。",
+      "path": "22-Balance/transport.md",
+      "tier": "support",
+      "local": "assets/22-Balance/transport.md"
+    },
+    {
+      "id": "T91",
+      "status": "库内已推",
+      "claim": "XXII 逆像传递　式 (208)–(212) 控制有限集合与稀疏集合的单层权重，并给出非周期单点的一致上界",
+      "needs": "无",
+      "limit": "(208)–(209) 无外部输入，周期点另计回返。",
+      "path": "22-Balance/transport.md",
+      "tier": "support",
+      "local": "assets/22-Balance/transport.md"
+    },
+    {
+      "id": "T92",
+      "status": "库内已推",
+      "claim": "XXII 完整有符号和上界　式 (213)–(217) 以有限末点的逆像平方和为上界，识别两支乘积和入口 4 的差",
+      "needs": "无",
+      "limit": "递推式 (216) 无外部输入，未证乘积累计超额次线性。",
+      "path": "22-Balance/energy.md",
+      "tier": "support",
+      "local": "assets/22-Balance/energy.md"
+    },
+    {
+      "id": "T93",
+      "status": "库内已推",
+      "claim": "XXII 移动逆像　式 (218)–(219) 计算逃逸轨道中段与周期点上的单层极限",
+      "needs": "无",
+      "limit": "轨道中段两侧距离都要趋于无穷。",
+      "path": "22-Balance/limits.md",
+      "tier": "support",
+      "local": "assets/22-Balance/limits.md"
+    },
+    {
+      "id": "T94",
+      "status": "库内已推",
+      "claim": "XXII 两类增长　式 (220) 分别确定环上点的二次系数和非周期点的线性系数",
+      "needs": "无",
+      "limit": "断言任一非空分量均有正密度另用 P。",
+      "path": "22-Balance/limits.md",
+      "tier": "support",
+      "local": "assets/22-Balance/limits.md"
+    },
+    {
+      "id": "T95",
+      "status": "库内已推",
+      "claim": "XXII 平方和判据　式 (221) 将原目标等价于有限截断平方和除以深度沿一列消失",
+      "needs": "无",
+      "limit": "式 (222) 另须无额外周期。等价式没有判定消失。",
+      "path": "22-Balance/limits.md",
+      "tier": "support",
+      "local": "assets/22-Balance/limits.md"
+    },
+    {
+      "id": "T100",
+      "status": "库内已推",
+      "claim": "XXIII 本原频率　式 (235) 给出保留总指数权重的本原频率衰减",
+      "needs": "无",
+      "limit": "对候选越界时刻计数，未用条件均匀假设。",
+      "path": "23-Internal/fourier.md",
+      "tier": "support",
+      "local": "assets/23-Internal/fourier.md"
+    },
+    {
+      "id": "T101",
+      "status": "库内已推",
+      "claim": "XXIII 联合混合 Q　式 (241) 同时控制总指数和偏移的联合律",
+      "needs": "无",
+      "limit": "先平滑最高一位再逐层相加。不保证每个罕见总和切片。",
+      "path": "23-Internal/mixing.md",
+      "tier": "support",
+      "local": "assets/23-Internal/mixing.md"
+    },
+    {
+      "id": "T102",
+      "status": "库内已推",
+      "claim": "XXIII 平衡合流 S　式 (246) 将位移的对数保留在根号内",
+      "needs": "无",
+      "limit": "对完整均匀低位。其他奇偏移只推广到偏移整数倍的平移。",
+      "path": "23-Internal/sync.md",
+      "tier": "support",
+      "local": "assets/23-Internal/sync.md"
+    },
+    {
+      "id": "T103",
+      "status": "库内已推",
+      "claim": "XXIII 选块下界 J　式 (252) 保持部分乘子、实偏移和中央总和",
+      "needs": "无",
+      "limit": "先在一个固定三进制单位类内取下界。",
+      "path": "23-Internal/blocks.md",
+      "tier": "support",
+      "local": "assets/23-Internal/blocks.md"
+    },
+    {
+      "id": "T104",
+      "status": "库内已推",
+      "claim": "XXIII 固定目标与按时比例 P、F　含偶单位目标和普通时钟式 (257)",
+      "needs": "无",
+      "limit": "固定目标下界允许随目标变化。",
+      "path": "23-Internal/blocks.md",
+      "tier": "support",
+      "local": "assets/23-Internal/blocks.md"
+    },
+    {
+      "id": "T105",
+      "status": "库内已推",
+      "claim": "XXIII 下降 A　式 (258) 保留首次奇落点与到达时刻，推出自然密度一的对数时间下降",
+      "needs": "无",
+      "limit": "门槛趋于无穷。不能由此推出到 1。",
+      "path": "23-Internal/descent.md",
+      "tier": "support",
+      "local": "assets/23-Internal/descent.md"
+    },
+    {
+      "id": "T106",
+      "status": "库内已推",
+      "claim": "XXIII 首次落点集合　式 (259) 以二项熵指数 g_0 控制集合和失败，足够回填 T40、T41、T53、T57、T62、T63",
+      "needs": "无",
+      "limit": "弱于 B 原式 (2) 的指数，不能移用于原强度的 T45。",
+      "path": "23-Internal/descent.md",
+      "tier": "support",
+      "local": "assets/23-Internal/descent.md"
+    },
+    {
+      "id": "T107",
+      "status": "库内已推",
+      "claim": "XXIII 恢复 B　式 (261) 由 T109 的坏点计数 D 恢复强指数集合界",
+      "needs": "无",
+      "limit": "D 到 (261) 的证明不再用其他外部结果。 T155 已回填 X。",
+      "path": "23-Internal/descent.md",
+      "tier": "support",
+      "local": "assets/23-Internal/descent.md"
+    },
+    {
+      "id": "T108",
+      "status": "库内已推",
+      "claim": "XXIII 逃逸幂和　式 (262) 在幂次严格大于二项熵时同时控制主干、分支代表与上密度",
+      "needs": "无",
+      "limit": "未覆盖 592/625。",
+      "path": "23-Internal/descent.md",
+      "tier": "support",
+      "local": "assets/23-Internal/descent.md"
+    },
+    {
+      "id": "T109",
+      "status": "库内已推",
+      "claim": "XXIII 坏点计数　由二维子空间定理的特例经十二块计数证明 D",
+      "needs": "无",
+      "limit": "只在 (263) 用 X。有限检查没有给出其渐近门槛。 T155 已回填 X。",
+      "path": "23-Internal/separation.md",
+      "tier": "support",
+      "local": "assets/23-Internal/separation.md"
+    },
+    {
+      "id": "T110",
+      "status": "库内已推",
+      "claim": "XXIII 分量下界　式 (271)–(272) 给出各非主分量对有限层平方和与完整有符号和极限的最低贡献",
+      "needs": "无",
+      "limit": "以每个分量最小元计一次。尚无消失上界。",
+      "path": "23-Internal/bridge.md",
+      "tier": "support",
+      "local": "assets/23-Internal/bridge.md"
+    },
+    {
+      "id": "T154",
+      "status": "库内已推",
+      "claim": "XXIV 有理点指数引理　式 (406)–(408) 用广义朗斯基行列式推导本项目需要的序列形式",
+      "needs": "无",
+      "limit": "次数与高度具有明确分离条件。",
+      "path": "24-Occupation/index-lemma.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T108",
+      "review": "为两素数估计准备高度分离引理，不能推出整数轨道归属。",
+      "equations": "(406)–(408)",
+      "tier": "support",
+      "local": "assets/24-Occupation/index-lemma.md"
+    },
+    {
+      "id": "T155",
+      "status": "库内已推",
+      "claim": "XXIV 两个素数　式 (409)–(411) 由整数辅助多项式证明 X，回接 (263)",
+      "needs": "无",
+      "limit": "仅证所用的特例，不给有效门槛。",
+      "path": "24-Occupation/two-primes.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T154",
+      "review": "以库内特例替换外部X的依赖，门槛非有效，直接收益在短区间估计。",
+      "equations": "(409)–(411)",
+      "tier": "support",
+      "local": "assets/24-Occupation/two-primes.md"
+    },
+    {
+      "id": "T111",
+      "status": "库内已推",
+      "claim": "XXIV 整数原像　式 (273)–(274) 控制未经过低区的末点平方和及高度截尾",
+      "needs": "无",
+      "limit": "指数尾允许从整条能量改用截到 2 的 n 次幂的原量。",
+      "path": "24-Occupation/interval.md",
+      "relation": "单侧或另有条件",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T95",
+      "review": "直接压住过高末点及未经过小源的外部区域，留下低源能量。",
+      "equations": "(273)–(274)",
+      "tier": "support",
+      "local": "assets/24-Occupation/interval.md"
+    },
+    {
+      "id": "T112",
+      "status": "库内已推",
+      "claim": "XXIV 有符号尾　式 (277) 先推送整段权重再消项，得到向量范数尾界",
+      "needs": "无",
+      "limit": "未对符号核在全部源上取绝对值。",
+      "path": "24-Occupation/vector.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T95",
+      "review": "把按终点求绝对值延至同档同刻消项之后，供后续向量误差复用。",
+      "equations": "(277)",
+      "tier": "support",
+      "local": "assets/24-Occupation/vector.md"
+    },
+    {
+      "id": "T113",
+      "status": "库内已推",
+      "claim": "XXIV 正权近似　式 (278)–(279) 用一段有限正源的访问向量近似完整逆像和",
+      "needs": "无",
+      "limit": "普通范数须计最短周期，回访范数可免。",
+      "path": "24-Occupation/vector.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T112",
+      "review": "给有限源替换付范数误差，普通平方和仍受最短回返控制。",
+      "equations": "(278)–(279)",
+      "tier": "support",
+      "local": "assets/24-Occupation/vector.md"
+    },
+    {
+      "id": "T114",
+      "status": "库内已推",
+      "claim": "XXIV 坏点计数　式 (280) 给出任意位置短区间中的下降失败点上界",
+      "needs": "无",
+      "limit": "使用完整二进制字，与所选轨道的后缀独立性无关。",
+      "path": "24-Occupation/descent.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T112",
+      "review": "建立任意位置区间的坏点计数，尚无关于固定坏点去向的结论。",
+      "equations": "(280)",
+      "tier": "support",
+      "local": "assets/24-Occupation/descent.md"
+    },
+    {
+      "id": "T115",
+      "status": "库内已推",
+      "claim": "XXIV 多项式截断　式 (281)–(283) 在从 n 的 1.86 次幂以下起点生成的集合外证消失",
+      "needs": "无",
+      "limit": "对未除回访数的量也成立，仅控制所列补集。",
+      "path": "24-Occupation/descent.md",
+      "relation": "单侧或另有条件",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T111",
+      "review": "独立证明候选集外已可忽略，源半径实降至多项式，集内仍是主项。",
+      "equations": "(283)",
+      "tier": "support",
+      "local": "assets/24-Occupation/descent.md"
+    },
+    {
+      "id": "T126",
+      "status": "库内已推",
+      "claim": "XXIV 三种对照　式 (320)–(322) 在负号、偏移 5 和 7237 下证临界碰撞概率正下界",
+      "needs": "无",
+      "limit": "正大偏移剔除整倍数。前缀模计数不足以区分。",
+      "path": "24-Occupation/control.md",
+      "relation": "其他",
+      "role": "对照或反例",
+      "family": "—",
+      "reference": "T118",
+      "review": "三个偏移系统有真碰撞下界，排除只靠共享低位字的论证。",
+      "equations": "(320)–(322)",
+      "tier": "support",
+      "local": "assets/24-Occupation/control.md"
+    },
+    {
+      "id": "T138",
+      "status": "库内已推",
+      "claim": "XXIV 整数逆字极限　式 (357)–(360) 证明正整数上斜率和的加权绝对增量可和",
+      "needs": "无",
+      "limit": "偏移正号的质量递减与最低代表同时使用。",
+      "path": "24-Occupation/loss.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T120",
+      "review": "在每个正整数上建立绝对增量总和，Haar平均不能替代这一步。",
+      "equations": "(358)–(360)",
+      "tier": "support",
+      "local": "assets/24-Occupation/loss.md"
+    },
+    {
+      "id": "T139",
+      "status": "库内已推",
+      "claim": "XXIV 损失质量　式 (361)–(363) 将任意集合的正项和化成沿真实轨道的损失均值",
+      "needs": "无",
+      "limit": "总量达到漂移只排除逃逸。",
+      "path": "24-Occupation/loss-limit.md",
+      "relation": "只判逃逸",
+      "role": "减少估计负担",
+      "family": "逃逸",
+      "reference": "T138",
+      "review": "只用非负损失级数及已知漂移区分逃逸，任何周期都会把损失扣完。",
+      "equations": "(361)–(363)",
+      "tier": "support",
+      "local": "assets/24-Occupation/loss-limit.md"
+    },
+    {
+      "id": "T140",
+      "status": "库内已推",
+      "claim": "XXIV 单调正项和　式 (364)–(367) 用主分量正项和给出两类增长系数上界",
+      "needs": "无",
+      "limit": "单调性用极限权重，有限深度尚无有效余项。",
+      "path": "24-Occupation/loss-limit.md",
+      "relation": "明示全判据",
+      "role": "减少估计负担",
+      "family": "主份额",
+      "reference": "T139",
+      "review": "单调的首达层目标有明确质量解释，极限逆权尚无实用截深误差。",
+      "equations": "(364)–(367)",
+      "tier": "support",
+      "local": "assets/24-Occupation/loss-limit.md"
+    },
+    {
+      "id": "T148",
+      "status": "库内已推",
+      "claim": "XXIV 延长模数　式 (388)–(389) 固定奇步数的联合混合允许延长三进制模数",
+      "needs": "无",
+      "limit": "额外长度的可用比例依赖误差次数。",
+      "path": "24-Occupation/extra.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T101",
+      "review": "在奇步数固定时延长三进制模数，长度受误差限制。",
+      "equations": "(388)–(389)",
+      "tier": "support",
+      "local": "assets/24-Occupation/extra.md"
+    },
+    {
+      "id": "T149",
+      "status": "库内已推",
+      "claim": "XXIV 三进制类　式 (390)–(391) 从任意允许的三进制等差类前移到统一的联合分布",
+      "needs": "无",
+      "limit": "按实际区间长度限制模数。",
+      "path": "24-Occupation/progressions.md",
+      "relation": "明示全判据",
+      "role": "换观测量",
+      "family": "碰撞与峰值",
+      "reference": "T133",
+      "review": "允许改在一条等差类测同一个临界概率，混合估计有价值，碰撞阶未变。",
+      "equations": "(390)–(391)",
+      "tier": "support",
+      "local": "assets/24-Occupation/progressions.md"
+    },
+    {
+      "id": "T156",
+      "status": "库内已推",
+      "claim": "XXIV 短区间强指数　式 (412)–(413) 以增强后的局部计数将原平方和截断降至 n 的 1.85 次幂",
+      "needs": "无",
+      "limit": "仍保留低区前移集合。",
+      "path": "24-Occupation/cutoff.md",
+      "relation": "单侧或另有条件",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T115",
+      "review": "改进全层截断幂次，留下同一候选集内问题。",
+      "equations": "(412)–(413)",
+      "tier": "support",
+      "local": "assets/24-Occupation/cutoff.md"
+    },
+    {
+      "id": "T157",
+      "status": "库内已推",
+      "claim": "XXIV 分母子列　式 (414)–(415) 在指定子列将截断降至 n 的 1.651 次幂",
+      "needs": "无",
+      "limit": "只沿逼近分母选层，未声称所有层同阶。",
+      "path": "24-Occupation/cutoff.md",
+      "relation": "明示全判据",
+      "role": "简化测量",
+      "family": "原量比较",
+      "reference": "T156",
+      "review": "只需下极限，可选分母子列把半径再降幂，不覆盖全层。",
+      "equations": "(414)–(415)",
+      "tier": "support",
+      "local": "assets/24-Occupation/cutoff.md"
+    },
+    {
+      "id": "T163",
+      "status": "库内已推",
+      "claim": "XXIV 全部周期的倒数和　式 (432)–(433) 全体环点共用一个收敛的幂和，约束指定长度以下的环数",
+      "needs": "无",
+      "limit": "只对各最小周期计一圈，未对吸引域计数。",
+      "path": "24-Occupation/budget.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T128",
+      "review": "所有周期互异点共用幂和预算，但该和没有被压到零。",
+      "equations": "(432)–(433)",
+      "tier": "support",
+      "local": "assets/24-Occupation/budget.md"
+    },
+    {
+      "id": "T164",
+      "status": "库内已推",
+      "claim": "XXIV 对数整数间距　式 (434)–(435) 以两个共用整数系数的积分给出任意周期修正的十次幂下界",
+      "needs": "无",
+      "limit": "不要求外部对数逼近界，非最优指数。",
+      "path": "24-Occupation/logarithms.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T155",
+      "review": "在库内给任意环修正的有效幂次间距，供长环剩余界使用。",
+      "equations": "(434)–(435)",
+      "tier": "support",
+      "local": "assets/24-Occupation/logarithms.md"
+    },
+    {
+      "id": "T175",
+      "status": "库内已推",
+      "claim": "XXIV 首达层支配　式 (460)–(461) 用每个单位目标自身的极限权重统一支配全部首达层",
+      "needs": "无",
+      "limit": "非单位须单列，统一常数未有效化。",
+      "path": "24-Occupation/domination.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T95",
+      "review": "每层按目标自身的极限质量支配，允许全层换序，常数尚未数值化。",
+      "equations": "(460)–(461)",
+      "tier": "support",
+      "local": "assets/24-Occupation/domination.md"
+    },
+    {
+      "id": "T176",
+      "status": "库内已推",
+      "claim": "XXIV 环外一步差　式 (462)–(463) 把全部非周期合并点的极限和按分量及入环前驱分开",
+      "needs": "无",
+      "limit": "允许另有周期，不能忽略每条环的入口损失。",
+      "path": "24-Occupation/mergers.md",
+      "relation": "只判逃逸",
+      "role": "换观测量",
+      "family": "逃逸",
+      "reference": "T95",
+      "review": "允许未知周期时保留全部直接入口的扣项，仍须判明哪些是非周期点。",
+      "equations": "(462)–(463)",
+      "tier": "support",
+      "local": "assets/24-Occupation/mergers.md"
+    },
+    {
+      "id": "T177",
+      "status": "库内已推",
+      "claim": "XXIV 固定截点　式 (464)–(465) 任意发散截点给相同的一步差极限，逐个固定截点非正等价于原目标",
+      "needs": "无",
+      "limit": "有额外环时原一步差趋向正无穷。全体固定截点的符号未证。",
+      "path": "24-Occupation/mergers.md",
+      "relation": "明示全判据",
+      "role": "减少估计负担",
+      "family": "碰撞与峰值",
+      "reference": "T176",
+      "review": "将统一尾控制改成每个固定截点的单侧问题，不要求共同的收敛速度。",
+      "equations": "(464)–(465)",
+      "tier": "support",
+      "local": "assets/24-Occupation/mergers.md"
+    },
+    {
+      "id": "T178",
+      "status": "库内已推",
+      "claim": "XXIV 首达乘积　式 (466)–(468) 原消失等价于绝对收敛的首次到达乘积和不超过入口 4 的平方",
+      "needs": "无",
+      "limit": "主不等式仍待证，两种反例在此都有有限的正贡献。",
+      "path": "24-Occupation/first-pairs.md",
+      "relation": "明示全判据",
+      "role": "减少估计负担",
+      "family": "碰撞与峰值",
+      "reference": "T177",
+      "review": "去整圈后两类反例都只留下有限正成本，目标成为绝对收敛的单侧不等式。",
+      "equations": "(466)–(468)",
+      "tier": "support",
+      "local": "assets/24-Occupation/first-pairs.md"
+    },
+    {
+      "id": "T179",
+      "status": "库内已推",
+      "claim": "XXIV 严格余量　式 (469)–(471) 仅主分量已用完入口平方，截点到 2^{47}-1 均有严格负余量",
+      "needs": "无",
+      "limit": "极限的符号不决定有限时间的符号，余量常数未给数值。",
+      "path": "24-Occupation/first-pairs.md",
+      "relation": "明示全判据",
+      "role": "减少估计负担",
+      "family": "碰撞与峰值",
+      "reference": "T178",
+      "review": "给出主分量的严格截点余量和有限可验证区，尚未使截点无界。",
+      "equations": "(469)–(471)",
+      "tier": "support",
+      "local": "assets/24-Occupation/first-pairs.md"
+    },
+    {
+      "id": "T190",
+      "status": "库内已推",
+      "claim": "XXIV 符号频率　式 (492)–(494) 由平衡合流得单个奇偶符号的傅里叶一范数节省及相对斜率平均",
+      "needs": "无",
+      "limit": "完整低位上使用，非逐斜率结论。",
+      "path": "24-Occupation/binary-spectrum.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T101",
+      "review": "在完整低位上平均相对斜率，提供共同字的频率节省。",
+      "equations": "(492)–(494)",
+      "tier": "support",
+      "local": "assets/24-Occupation/binary-spectrum.md"
+    },
+    {
+      "id": "T191",
+      "status": "库内已推",
+      "claim": "XXIV 共同低位　式 (495)–(496) 协方差与联合正态误差由非零层平均和零层占时控制",
+      "needs": "无",
+      "limit": "零层停留需另估，不设两路独立。",
+      "path": "24-Occupation/calendar.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T190",
+      "review": "将共用低位相关拆为零层等待与非零层，额外时间仍须估计。",
+      "equations": "(495)–(496)",
+      "tier": "support",
+      "local": "assets/24-Occupation/calendar.md"
+    },
+    {
+      "id": "T192",
+      "status": "库内已推",
+      "claim": "XXIV 滑动比较　式 (497) 在实平移中把乘法高度分开的计数与低层检验分离",
+      "needs": "无",
+      "limit": "高斯比较仅在积分意义下。",
+      "path": "24-Occupation/shift-clock.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T191",
+      "review": "用实平移的积分误差比较两个商，未先验随机化未来位。",
+      "equations": "(497)",
+      "tier": "support",
+      "local": "assets/24-Occupation/shift-clock.md"
+    },
+    {
+      "id": "T199",
+      "status": "库内已推",
+      "claim": "XXIV 变动步长　式 (514)–(516) 长分母的商也有低位均匀界和差值间距界",
+      "needs": "无",
+      "limit": "由 T155 给存在性门槛。",
+      "path": "24-Occupation/mesh.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T155",
+      "review": "整数商的间距与均匀性，门槛仍非有效。",
+      "equations": "(514)–(516)",
+      "tier": "support",
+      "local": "assets/24-Occupation/mesh.md"
+    },
+    {
+      "id": "T200",
+      "status": "库内已推",
+      "claim": "XXIV 同平移双商　式 (517)–(519) 同一小平移下两商的条件矩形概率有平均误差界",
+      "needs": "无",
+      "limit": "包含商相等的可能性。",
+      "path": "24-Occupation/paired-grid.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T199",
+      "review": "保留同一次平移下两个商相等的可能。",
+      "equations": "(517)–(519)",
+      "tier": "support",
+      "local": "assets/24-Occupation/paired-grid.md"
+    },
+    {
+      "id": "T201",
+      "status": "库内已推",
+      "claim": "XXIV 缩短步长　式 (520)–(521) 保留商数，通过指数对齐及合流传递列均值",
+      "needs": "无",
+      "limit": "先选检验再取二次平均。",
+      "path": "24-Occupation/grid-transfer.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T200",
+      "review": "在前移过程中对齐商与指数，先选检验再平均。",
+      "equations": "(520)–(521)",
+      "tier": "support",
+      "local": "assets/24-Occupation/grid-transfer.md"
+    },
+    {
+      "id": "T202",
+      "status": "库内已推",
+      "claim": "XXIV 长模数列　式 (522)–(524) 固定比例的三进制指数可在余数平均中吸收",
+      "needs": "无",
+      "limit": "余数等权并非真实前缀重数。",
+      "path": "24-Occupation/grid-limit.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T201",
+      "review": "可以吸收正比例的长模数，余数等权尚未换成前缀重数。",
+      "equations": "(522)–(524)",
+      "tier": "support",
+      "local": "assets/24-Occupation/grid-limit.md"
+    },
+    {
+      "id": "T203",
+      "status": "库内已推",
+      "claim": "XXIV 原前缀　式 (525)–(526) 留正比例未读位时，真实完整前缀的末点检验只需保留奇步数和相应高度",
+      "needs": "无",
+      "limit": "受时钟条件限制，非逐个前缀。",
+      "path": "24-Occupation/prefix-limit.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T202",
+      "review": "对实际完整前缀平均完成降维，保留正比例未读位和时钟要求。",
+      "equations": "(525)–(526)",
+      "tier": "support",
+      "local": "assets/24-Occupation/prefix-limit.md"
+    },
+    {
+      "id": "T204",
+      "status": "库内已推",
+      "claim": "XXIV 分量尾和　式 (527)–(529) 不变标签的统一速率及大最小元分量总尾",
+      "needs": "无",
+      "limit": "常数不提供实际生效门槛。",
+      "path": "24-Occupation/density-rate.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T164",
+      "review": "给分量尾及不变标签一致速率，只能压大最小元分量之并。",
+      "equations": "(527)–(529)",
+      "tier": "support",
+      "local": "assets/24-Occupation/density-rate.md"
+    },
+    {
+      "id": "T28",
+      "status": "库内已推",
+      "claim": "XIII 有限时钟单点上界　首次到 1 恰在任一有限时刻的概率至多为常数除以对数的平方根，T27 可直接查原始 5i",
+      "needs": "无",
+      "limit": "单点上界和校正误差只用 S。不控制无穷处。用方差消失排除反例另需 F、P，见 T27。",
+      "path": "13-Branching/clocks.md",
+      "tier": "support",
+      "local": "assets/13-Branching/clocks.md"
+    },
+    {
+      "id": "T30",
+      "status": "库内已推",
+      "claim": "XVIII 式 (83)　正负号临界平均对数高度为 O(\\sqrt{i\\ln i})",
+      "needs": "无",
+      "limit": "XVI 的首次落点计数替代 XIV 原证明 的 S。高度界不保证进入固定小区间。",
+      "path": "18-Front/height.md",
+      "tier": "support",
+      "local": "assets/18-Front/height.md"
+    },
+    {
+      "id": "T31",
+      "status": "库内已推",
+      "claim": "XVIII 式 (85)　正号超时率至多为末段余数差均值的四倍加消失误差，负号对应均值有严格正下界",
+      "needs": "无",
+      "limit": "原 XIV 式 (26)–(27) 配合 (83)。从均值消失排除反例另用 P，见 T51。",
+      "path": "18-Front/height.md",
+      "tier": "support",
+      "local": "assets/18-Front/height.md"
+    },
+    {
+      "id": "T43",
+      "status": "库内已推",
+      "claim": "XV 较小尺度同前缀上界　式 (49) 用两个较小尺度从第零步计算的同前缀差值尾率或均方差控制原概率",
+      "needs": "无",
+      "limit": "保留原窗口长度，余项无有效速率。仅求消失的充分性可用 S、A、P。尚未证明右端趋零。",
+      "path": "15-Tails/transfer.md",
+      "tier": "support",
+      "local": "assets/15-Tails/transfer.md"
+    },
+    {
+      "id": "T49",
+      "status": "库内已推",
+      "claim": "XVII 同层均方差传递　式 (81) 以首次落点的模 5 幂同余筛选控制 T43 两尺度上界",
+      "needs": "无",
+      "limit": "式 (78)–(80) 无外部输入。窗口长度不变，仍须控制筛选后的归一化均方差。",
+      "path": "17-Landing/product.md",
+      "tier": "support",
+      "local": "assets/17-Landing/product.md"
+    },
+    {
+      "id": "T51",
+      "status": "库内已推",
+      "claim": "XVIII 短窗口判据　临界步开始的模 4 均值沿一列趋零即排除反例，窗长与 \\sqrt{N\\ln N} 之比须趋于无穷",
+      "needs": "无",
+      "limit": "允许次线性窗口。不能将从零累计时的分母擅自放大到临界步数。",
+      "path": "18-Front/height.md",
+      "tier": "support",
+      "local": "assets/18-Front/height.md"
+    },
+    {
+      "id": "T57",
+      "status": "库内已推",
+      "claim": "XVIII 同类双端记分　用同一前缀下两端的模 4 计数双向控制主分量与其补集的有向共存质量",
+      "needs": "无",
+      "limit": "由 T106 或 T80 去掉有限迟到。两尺度充分性见 T102、T104。",
+      "path": "18-Front/pairs.md",
+      "tier": "support",
+      "local": "assets/18-Front/pairs.md"
+    },
+    {
+      "id": "T58",
+      "status": "库内已推",
+      "claim": "XVIII 低分与差值　若有正号反例，同类伴点低于 1/8 且本端模 4 均值超过伴点至少固定正量 ξ 的联合概率在两尺度之和有正下极限",
+      "needs": "无",
+      "limit": "ξ 严格小于 1/8。无需 B、A 或窗长比极限。两个窗口均超线性时可改用 S、F、P。",
+      "path": "18-Front/pairs.md",
+      "tier": "support",
+      "local": "assets/18-Front/pairs.md"
+    },
+    {
+      "id": "T73",
+      "status": "库内已推",
+      "claim": "XX 首次到 1 的倒数权重　式 (156)–(161) 在首次入 1 时收回剩余量，控制补偿总和及临界时钟夹逼",
+      "needs": "无",
+      "limit": "归一化上限为渐近量，有限范围可以超过 1。",
+      "path": "20-Flux/budget.md",
+      "tier": "support",
+      "local": "assets/20-Flux/budget.md"
+    },
+    {
+      "id": "T74",
+      "status": "库内已推",
+      "claim": "XX 两尺度共同上界　式 (162) 以一个模计数总和的缺额同时控制指定分量乘积与原联合事件",
+      "needs": "无",
+      "limit": "平均和最小值均按同一对尺度选取。尚缺总和的渐近下界。",
+      "path": "20-Flux/budget.md",
+      "tier": "support",
+      "local": "assets/20-Flux/budget.md"
+    },
+    {
+      "id": "T75",
+      "status": "库内已推",
+      "claim": "XX 饱和判据　沿一列达到渐近上限足以排除反例，删除全部先期补偿后饱和不可能",
+      "needs": "无",
+      "limit": "充分性由 T104 提供固定目标正下密度。逆向校验可用 T80。",
+      "path": "20-Flux/budget.md",
+      "tier": "support",
+      "local": "assets/20-Flux/budget.md"
+    },
+    {
+      "id": "T76",
+      "status": "库内已推",
+      "claim": "XX 补偿尾部　式 (164) 在所列范围给出归一化损失至少为常数除以目标上限",
+      "needs": "无",
+      "limit": "式 (163) 上界无外部输入，允许任意缓慢增长的目标截断。",
+      "path": "20-Flux/tail.md",
+      "tier": "support",
+      "local": "assets/20-Flux/tail.md"
+    },
+    {
+      "id": "T77",
+      "status": "库内已推",
+      "claim": "XX 三档权重差　式 (165) 用同类两端三档补偿权重之差直接控制原联合事件，指定分量只用第三档",
+      "needs": "无",
+      "limit": "采用本页的确定性窗口。反例后果另用 T58 的 S、J。尚缺权重差同时趋零。",
+      "path": "20-Flux/pairs.md",
+      "tier": "support",
+      "local": "assets/20-Flux/pairs.md"
+    },
+    {
+      "id": "T81",
+      "status": "库内已推",
+      "claim": "XXI 算术和首项　式 (175)–(178) 给出系数为主分量密度乘以 ln(4/3)/2，上侧误差有界",
+      "needs": "无",
+      "limit": "下侧仅证次线性，主分量密度未定。",
+      "path": "21-Clock/constant.md",
+      "tier": "support",
+      "local": "assets/21-Clock/constant.md"
+    },
+    {
+      "id": "T82",
+      "status": "库内已推",
+      "claim": "XXI 第三档平均界　式 (179)–(181) 从逐笔包含得到两尺度平均上界，分离永久共存与有限迟到",
+      "needs": "无",
+      "limit": "保留固定窗口和低端损失。对全体前缀类平均。",
+      "path": "21-Clock/third.md",
+      "tier": "support",
+      "local": "assets/21-Clock/third.md"
+    },
+    {
+      "id": "T83",
+      "status": "库内已推",
+      "claim": "XXI 第三档充分性　式 (183) 只用第三档的两尺度消失就足以排除反例",
+      "needs": "无",
+      "limit": "另一路线的式 (182) 用 Q 替换有限迟到，不用于式 (183)。",
+      "path": "21-Clock/third.md",
+      "tier": "support",
+      "local": "assets/21-Clock/third.md"
+    },
+    {
+      "id": "T50",
+      "status": "库内已推",
+      "claim": "XVII 固定小分量　若有正号反例，一批固定有限的非主分量与主分量的筛选后归一化有向混合在两尺度之和有正下极限",
+      "needs": "无",
+      "limit": "指定某一非主分量只能提取子列，门槛无有效数值。负号与偏移 5 另用 S、J 处理主分量与补集。",
+      "path": "17-Landing/product.md",
+      "tier": "same-page",
+      "local": "assets/17-Landing/product.md"
+    },
+    {
+      "id": "T150",
+      "status": "库内已推",
+      "claim": "XXIV 完整前缀　式 (392)–(393) 允许在指定的完全交替前缀内进行临界碰撞检验",
+      "needs": "无",
+      "limit": "仅限足够小的正比例。未覆盖 0.52，也未证明消失。",
+      "path": "24-Occupation/progressions.md",
+      "relation": "明示全判据",
+      "role": "简化测量",
+      "family": "碰撞与峰值",
+      "reference": "T149",
+      "review": "改到指定交替前缀的指数稀少样本，比例小，尚不能覆盖原长前缀。",
+      "equations": "(392)–(393)",
+      "tier": "same-page",
+      "local": "assets/24-Occupation/progressions.md"
+    }
+  ],
+  "tests": [
+    "assets/24-Occupation/checks/prefix.py",
+    "assets/extra.py"
+  ],
+  "lean": false,
+  "reader": {
+    "formulas": 5830,
+    "blocks": 516,
+    "tags": 229,
+    "pages": 63
+  },
+  "files": [
+    {
+      "path": "CHECKS.md",
+      "bytes": 1654,
+      "sha256": "8ea2f7ed6d526dd89daa8a417b9720e2fe794ecd16c195efe95b880cf72377f9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2749,
+      "sha256": "78f2b4054f937703d8b3e74324f4a4d78cabdd6de7ef98d93911ff8a2ce79277"
+    },
+    {
+      "path": "TRACKS.md",
+      "bytes": 19851,
+      "sha256": "de594bdef4f9d0f9e3d60e811d6e9f1fb53bb6562ee170d7500fc959f94d097d"
+    },
+    {
+      "path": "assets/11-Foundations/conditional.md",
+      "bytes": 10627,
+      "sha256": "8e4b0d41276f6dbb489ae65b9d87c372b87e45cab275e7568ce69b833a9a1027"
+    },
+    {
+      "path": "assets/12-Diagnostics/inputs.md",
+      "bytes": 7430,
+      "sha256": "e4830824a066fce182854eb663a2f049257ecbc4433ba8e07eaf5d68b619071d"
+    },
+    {
+      "path": "assets/13-Branching/clocks.md",
+      "bytes": 5688,
+      "sha256": "ed4b3fa8f93886f9361dc21f0bdc90f8380e20ff3d711f09f2e90b0243470e65"
+    },
+    {
+      "path": "assets/13-Branching/inverse.md",
+      "bytes": 9716,
+      "sha256": "48a37bf551e225de46574bd7be7c4521497355f05fa24e865e4d3342663d359c"
+    },
+    {
+      "path": "assets/13-Branching/transfer.md",
+      "bytes": 11792,
+      "sha256": "fe356f722337b883b6bb7fec3fac860f4893e7ff2cc5a07d177fa0e0b22ae458"
+    },
+    {
+      "path": "assets/15-Tails/transfer.md",
+      "bytes": 6236,
+      "sha256": "80609493a881b2685aa9aa840ec02458041511d12a3eeba8644d1563fbe88f86"
+    },
+    {
+      "path": "assets/16-Mixing/coupling.md",
+      "bytes": 5479,
+      "sha256": "255febf5c7f955704e7ad76c62e5a61df7ef05626423ba5cdb5c48b522cae7be"
+    },
+    {
+      "path": "assets/17-Landing/carry.md",
+      "bytes": 5801,
+      "sha256": "777d20012a1a2567ac2a955c137ac2d33208281200b316b0b7003eb2eb4c61e1"
+    },
+    {
+      "path": "assets/17-Landing/product.md",
+      "bytes": 10890,
+      "sha256": "351943aaf0a41ccbda719379aa953b356f07872d3d05d4fc38d37efd02a3df81"
+    },
+    {
+      "path": "assets/17-Landing/transfer.md",
+      "bytes": 8788,
+      "sha256": "94e599a172ea0185431327c781a3d5bd4f331af10c97d957489e43160bcc6fb4"
+    },
+    {
+      "path": "assets/18-Front/height.md",
+      "bytes": 4681,
+      "sha256": "d26ece8ba3242696d6bd93ef359dd3ed3f8de87c049cfe45f533ad91e78662c9"
+    },
+    {
+      "path": "assets/18-Front/pairs.md",
+      "bytes": 7515,
+      "sha256": "db67c0642153115745ab71b37c5290d83b02c5943e0543e2dc9f9e32b7647e37"
+    },
+    {
+      "path": "assets/20-Flux/budget.md",
+      "bytes": 8556,
+      "sha256": "f7951f82743769d3bd92b8bd1b350508c09a3c9172965b0c9b8d4355a436eb56"
+    },
+    {
+      "path": "assets/20-Flux/pairs.md",
+      "bytes": 5597,
+      "sha256": "d77abb0aba2429f5a9640db2e2ab1461950abdaad6fe109705d1ec73055ca8b7"
+    },
+    {
+      "path": "assets/20-Flux/tail.md",
+      "bytes": 3710,
+      "sha256": "446ee454764b2bcb16f75a78386b3236781737631a9c8ac351ee09ee40fdaa43"
+    },
+    {
+      "path": "assets/21-Clock/constant.md",
+      "bytes": 5606,
+      "sha256": "b42419459e74d9e7cad2291fc36e244e8932553266df253a27d1e37e2ab53a23"
+    },
+    {
+      "path": "assets/21-Clock/coupling.md",
+      "bytes": 7020,
+      "sha256": "1fc486796af70de40522aabc42882e0c5e766c6372a8d883ed0f505820d5a40c"
+    },
+    {
+      "path": "assets/21-Clock/renewal.md",
+      "bytes": 7888,
+      "sha256": "415f1a95acb87e7b842d252187a0d581a71297f36083d1d82f999d1b83af5774"
+    },
+    {
+      "path": "assets/21-Clock/third.md",
+      "bytes": 5905,
+      "sha256": "fafdeed95387ab18f157f8a223a6243c94a64429f151d00c9ae601f1f209d04a"
+    },
+    {
+      "path": "assets/21-Clock/trace.md",
+      "bytes": 4720,
+      "sha256": "5ed2abcb07a5cf140699c14aff66f194dfe2fc7d774df529aa685ead547d1a1c"
+    },
+    {
+      "path": "assets/22-Balance/energy.md",
+      "bytes": 4529,
+      "sha256": "aa8ab6faeef14870b96f7418b8bf196015f220e2e557d177bd32b01e7d723b9d"
+    },
+    {
+      "path": "assets/22-Balance/kernel.md",
+      "bytes": 5678,
+      "sha256": "b742d9ba6e610515f7cea858f56d62e887875949d6d6068590d1556a3818eb22"
+    },
+    {
+      "path": "assets/22-Balance/limits.md",
+      "bytes": 6844,
+      "sha256": "3db68907e743a3515b460d3ece6c05262a2375b59bbf34bfef4d8b2dcc820fc7"
+    },
+    {
+      "path": "assets/22-Balance/transport.md",
+      "bytes": 5514,
+      "sha256": "fc3873777441daf757460750b26c995fc34552ab75c25ff28c07c93fb5e76ee1"
+    },
+    {
+      "path": "assets/23-Internal/blocks.md",
+      "bytes": 8214,
+      "sha256": "813857591585b2f5000284a622862aa8c48e88f7dca3a77fb9ec8d9f5969a2fd"
+    },
+    {
+      "path": "assets/23-Internal/bridge.md",
+      "bytes": 3466,
+      "sha256": "749fa79782519714277ee476eb55b42fe0efea5821b98a719f3d7ca3d03f5ab6"
+    },
+    {
+      "path": "assets/23-Internal/descent.md",
+      "bytes": 10264,
+      "sha256": "97825a3357a32249d065cfaa594426c7e5693f326180e138852b6ff95c8e631a"
+    },
+    {
+      "path": "assets/23-Internal/fourier.md",
+      "bytes": 7633,
+      "sha256": "386a7427cc4155b3238b6201b24322d2392b85082689fe0054b0a03c624b2b72"
+    },
+    {
+      "path": "assets/23-Internal/mixing.md",
+      "bytes": 4762,
+      "sha256": "1d8f3504793436227595bfdbd4d5b2b5483d4e6a9665b20195e0c2036573de70"
+    },
+    {
+      "path": "assets/23-Internal/separation.md",
+      "bytes": 8974,
+      "sha256": "e44389db379564f81eb4f6456aa86177384463ec8791dda5e01c20a3efb5d072"
+    },
+    {
+      "path": "assets/23-Internal/sync.md",
+      "bytes": 7152,
+      "sha256": "677428fb32ecd027bad39de12c03905e9cb8ae8167570baa631ed4895b61a65b"
+    },
+    {
+      "path": "assets/24-Occupation/binary-spectrum.md",
+      "bytes": 4609,
+      "sha256": "a3f0acf2f2db23e6cb05b1aed4d475c7cb009775753f70b03e3559f30dab5f93"
+    },
+    {
+      "path": "assets/24-Occupation/budget.md",
+      "bytes": 3717,
+      "sha256": "5dad2ce2d2ff1673dec8eb3a9863c1c9921ab0fc7807da0c0a34f538638d70e2"
+    },
+    {
+      "path": "assets/24-Occupation/calendar.md",
+      "bytes": 4960,
+      "sha256": "9792028da55d9dafbd97c4606b0b0186c0805fc6620ec98e6ff5e485a79cfc26"
+    },
+    {
+      "path": "assets/24-Occupation/checks/cycles.py",
+      "bytes": 6253,
+      "sha256": "a241780a64cdc91bd67e385de185c1b76d80751b5449becd7a50a77820c87cb0"
+    },
+    {
+      "path": "assets/24-Occupation/checks/moments.py",
+      "bytes": 7047,
+      "sha256": "fd05b4b638708a8c23ea963790f46d933c3e0e88fa946c6ef7cee6029b5ce93c"
+    },
+    {
+      "path": "assets/24-Occupation/checks/occupation.py",
+      "bytes": 6498,
+      "sha256": "cc63bfb6dc2b4e3863b05301cf2e9899f1bfad7feb9ede47d133f97bfc58e819"
+    },
+    {
+      "path": "assets/24-Occupation/checks/prefix.cpp",
+      "bytes": 3356,
+      "sha256": "1ab5dcbc28eeedc77629600252abd6516e8381980d265ada3a3afe33c6d1907d"
+    },
+    {
+      "path": "assets/24-Occupation/checks/prefix.csv",
+      "bytes": 9140,
+      "sha256": "734fadb3eb01c624db3ec59ddca9102ae8df78bd3fec2dd20933e14d2fbbb576"
+    },
+    {
+      "path": "assets/24-Occupation/checks/prefix.py",
+      "bytes": 6617,
+      "sha256": "0e6914a2a4d1a4b8e42a2dd2d8ba1ca561df591193aa1e922b31f2ae54ce19c2"
+    },
+    {
+      "path": "assets/24-Occupation/control.md",
+      "bytes": 5555,
+      "sha256": "4c74d632a063e1b668e6f884b41ca038294ba2e15ff55eb59fb1f11a4b517052"
+    },
+    {
+      "path": "assets/24-Occupation/cutoff.md",
+      "bytes": 5043,
+      "sha256": "9b4249396447084d4d08af36bb8465891f0870f13a993148a7c46cee14c9056f"
+    },
+    {
+      "path": "assets/24-Occupation/density-rate.md",
+      "bytes": 4094,
+      "sha256": "78a83ebc6773273e52716eca98c881aafe1cdff18f4e8f0d83e1d2fac5e55567"
+    },
+    {
+      "path": "assets/24-Occupation/descent.md",
+      "bytes": 6187,
+      "sha256": "ee1b1bd4024f78a5cc99fccc51e5731492b196bab1bd2bd58f1224c6178f39b8"
+    },
+    {
+      "path": "assets/24-Occupation/domination.md",
+      "bytes": 4190,
+      "sha256": "4c09981095af2c0f5a2b0679aeb2e18c30624b885beadc76710e2c285b94c03f"
+    },
+    {
+      "path": "assets/24-Occupation/extra.md",
+      "bytes": 5801,
+      "sha256": "b2afea0e6079d8a5786fe5a2e7c7c0fdff2b211c7637d92c59cd258df98826d8"
+    },
+    {
+      "path": "assets/24-Occupation/first-pairs.md",
+      "bytes": 5058,
+      "sha256": "3c11f723106aaea1a867a4e4f88cb5692da2799f0206df1808b159d074e1aff7"
+    },
+    {
+      "path": "assets/24-Occupation/grid-limit.md",
+      "bytes": 3810,
+      "sha256": "8b8c0a54aeb083ad4efa848bb772427af7cdc8a4bbfa934aa167d96edaadc69d"
+    },
+    {
+      "path": "assets/24-Occupation/grid-transfer.md",
+      "bytes": 5060,
+      "sha256": "c8e2d8349d61b8c79c7ac28e9e6c6e90f6993ea3d06631106bf1ae6c032d386b"
+    },
+    {
+      "path": "assets/24-Occupation/index-lemma.md",
+      "bytes": 5054,
+      "sha256": "53a134a883c74c068067191dc12438b6525fafc9216c07fd52082f2271b46cfe"
+    },
+    {
+      "path": "assets/24-Occupation/interval.md",
+      "bytes": 3122,
+      "sha256": "bb174500b9827a354f173509716d5dd40d417a9bf8752f983ee24cd261fe30c9"
+    },
+    {
+      "path": "assets/24-Occupation/logarithms.md",
+      "bytes": 5039,
+      "sha256": "7352bb282a294072cc07c32dc78b0ff43e7fa3454ff9fb3feb6e359473abc409"
+    },
+    {
+      "path": "assets/24-Occupation/loss-limit.md",
+      "bytes": 6012,
+      "sha256": "ee2c72ca891fcdad1337431cc015caf6e626c14fafa02104f2a875ec00118891"
+    },
+    {
+      "path": "assets/24-Occupation/loss.md",
+      "bytes": 4912,
+      "sha256": "98f946a0db88b2d02114bb5ff751c0c46b525688e5fec4b4c1724e10dc79c382"
+    },
+    {
+      "path": "assets/24-Occupation/mergers.md",
+      "bytes": 6112,
+      "sha256": "6633d933df3453d90e338d00ed617527cb28d45d42a9590ee24a8b6c9fbff8aa"
+    },
+    {
+      "path": "assets/24-Occupation/mesh.md",
+      "bytes": 3358,
+      "sha256": "b022c39b3f89c84dbbc691ea152a044af6d02a55011030dadfb68933a385e1f6"
+    },
+    {
+      "path": "assets/24-Occupation/one-scale.md",
+      "bytes": 3667,
+      "sha256": "4a1da0e55eec7f78b456ebfd5dc1456e5bda4daf7222ebc506a8630caf4869f1"
+    },
+    {
+      "path": "assets/24-Occupation/paired-grid.md",
+      "bytes": 4714,
+      "sha256": "57597a884e810b644afc720505bfd16b6ad9eee9d09dcd92cdb6eea3bbf8b91b"
+    },
+    {
+      "path": "assets/24-Occupation/prefix-control.md",
+      "bytes": 6830,
+      "sha256": "e747c940a57a610e7cbe7138c0c9a12316518f25f0e28a74541e821647ac7ebb"
+    },
+    {
+      "path": "assets/24-Occupation/prefix-data.md",
+      "bytes": 3332,
+      "sha256": "d90ed80a907d4bbadcdcb8d94ddbc4536f4ef7df46c5062d4108032339c27d60"
+    },
+    {
+      "path": "assets/24-Occupation/prefix-labels.md",
+      "bytes": 4082,
+      "sha256": "79a736436a0103a98a97374844b192e504486b697b2bcc239c3033061dad4661"
+    },
+    {
+      "path": "assets/24-Occupation/prefix-limit.md",
+      "bytes": 3625,
+      "sha256": "756d07c0e1ce2336b47c420fa24d9e5fa9869dd9aff86295a8f608a973830257"
+    },
+    {
+      "path": "assets/24-Occupation/progressions.md",
+      "bytes": 5695,
+      "sha256": "ceec3dfcfdf61b64b6dbf7d39a8b4f622ec7f498f6bdbb73e6c338c3594f09ea"
+    },
+    {
+      "path": "assets/24-Occupation/shift-clock.md",
+      "bytes": 6269,
+      "sha256": "9ad4f81d6ef83c52ae252a51225bbd2167a5e466008c3fc98a61559d58cea6aa"
+    },
+    {
+      "path": "assets/24-Occupation/two-primes.md",
+      "bytes": 5648,
+      "sha256": "0d94636bd79bfafd4f467cbc2c0a52a6f79c2d04c0b4a99f5338b576f5e65704"
+    },
+    {
+      "path": "assets/24-Occupation/vector.md",
+      "bytes": 4528,
+      "sha256": "9636ceca610eded71f4df8b7d5c08fa38e5b3da50a203907740058da9227a199"
+    },
+    {
+      "path": "assets/extra.py",
+      "bytes": 2192,
+      "sha256": "cb50df548bb7c3628fe7dd02f40c85f96bcfd633617dbcf2bccf502fb13e8793"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3016401,
+      "sha256": "4425299b1f0a74e43bc0354f821deff7670cad669eddf1f4bb8fd5965838b8cd"
+    },
+    {
+      "path": "library/references.csv",
+      "bytes": 11013,
+      "sha256": "de991f5deb6d673a7cbb10581104f667c2e10961a19ca2fe0fc90c8c32a51e3e"
+    },
+    {
+      "path": "library/sources.csv",
+      "bytes": 14799,
+      "sha256": "13381da6eff110ae83f925f8ac57fa0b35ddf8c1e80c6839964334b3331784de"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 5508,
+      "sha256": "fb8211a87f4d99c05f4ce4d748c2fe22e7fd4117d637630c37ead5b10ffc1e48"
+    }
+  ]
+}

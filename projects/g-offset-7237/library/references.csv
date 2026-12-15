@@ -1,0 +1,73 @@
+﻿source,line,label,original_target,original_sha256
+11-Foundations/conditional.md,51,VIII 第 1–2 节,08-Coalescence/two-scales.md,d5fc87c6490d929a009381b1fbdea16ed48571193e812f19f5f93269744403b0
+11-Foundations/conditional.md,122,VIII 第 5 节,08-Coalescence/two-scales.md,d5fc87c6490d929a009381b1fbdea16ed48571193e812f19f5f93269744403b0
+11-Foundations/core.md,9,I 第 2 页,01-Research/Collatz-Research.pdf,8791ec595fe8792b8edfa3a7a82d51ae64e6762fca4f6238aa2c30db70997983
+11-Foundations/core.md,27,II 第 2–3 页,02-Derivations/Collatz-Derivations.pdf,9122eac742fdab3a5a261a7eb012ec9d93a2accc6c75d77364e8b27682ce26e0
+11-Foundations/core.md,52,III 第 7 页,03-Joint/Collatz-Joint.pdf,14505e6ff2bc0daa8f000bd18d65ebd23188829a98ef0040739cb468467b1c0a
+11-Foundations/core.md,52,IV 第 2–3 页,04-Symmetry/Collatz-Symmetry.pdf,3b1336769c6a8ebde61042c0dbb83f77d9ac30d5256471f777e702a348a4d2f7
+11-Foundations/core.md,98,II 第 4–5 页的有限分解,02-Derivations/Collatz-Derivations.pdf,9122eac742fdab3a5a261a7eb012ec9d93a2accc6c75d77364e8b27682ce26e0
+11-Foundations/core.md,98,III 第 2–3 页,03-Joint/Collatz-Joint.pdf,14505e6ff2bc0daa8f000bd18d65ebd23188829a98ef0040739cb468467b1c0a
+11-Foundations/core.md,98,第 8 页,03-Joint/Collatz-Joint.pdf,14505e6ff2bc0daa8f000bd18d65ebd23188829a98ef0040739cb468467b1c0a
+11-Foundations/core.md,132,IV 第 1–3 页,04-Symmetry/Collatz-Symmetry.pdf,3b1336769c6a8ebde61042c0dbb83f77d9ac30d5256471f777e702a348a4d2f7
+11-Foundations/core.md,132,第 8 页,04-Symmetry/Collatz-Symmetry.pdf,3b1336769c6a8ebde61042c0dbb83f77d9ac30d5256471f777e702a348a4d2f7
+11-Foundations/core.md,140,18 项表,04-Symmetry/checks/small_odd.csv,b8e53e986c90c94901c8e85c4e4cd717b9580980c3f7ab9178685a28fbbb338b
+11-Foundations/core.md,152,VIII 第 2 节,08-Coalescence/README.md,d8ed1bfd172d00f0119493c4425149afaff9292a06f7d4dff113ba640c87f56f
+11-Foundations/core.md,162,IX 第 1–4 节,09-Predecessors/README.md,22e60f76d29de317db79df6f8a5aa1f4a3a0dde12460eb8bbb9aa04382b8c335
+13-Branching/transfer.md,33,XII 第 2 节,12-Diagnostics/criterion.md,ac7a90006a6f6ca01befe7a597e7e4b973655f882d0eeaf59fc8792b4cf17d3d
+13-Branching/transfer.md,35,XII 第 3.2 节,12-Diagnostics/criterion.md,ac7a90006a6f6ca01befe7a597e7e4b973655f882d0eeaf59fc8792b4cf17d3d
+13-Branching/transfer.md,112,VIII 第 5 节,08-Coalescence/two-scales.md,d5fc87c6490d929a009381b1fbdea16ed48571193e812f19f5f93269744403b0
+14-Variance/mod4.md,61,程序,14-Variance/checks/verify.py,58689bbc604aeca7b4d1df71be886970ca22558bd6ebda09adc477c4e0e1eec8
+14-Variance/mod4.md,94,T30,14-Variance/height.md,a35a94a3c51b17487606c77019cfc2d0a3da5c12a4c749fdaff2af5c987e3f0c
+14-Variance/mod4.md,120,时钟枚举,14-Variance/checks/windows.cpp,8861d5578ce3c1be111324192fa3b113c77bb55982620bd78179c54280a7899a
+14-Variance/mod4.md,122,VIII 第 5 节,08-Coalescence/two-scales.md,d5fc87c6490d929a009381b1fbdea16ed48571193e812f19f5f93269744403b0
+14-Variance/mod4.md,148,数值表,14-Variance/checks/residues.csv,16ccfd172a8814a5060e6eed810f424c5cd6a869f472f09dde2f022c96de5095
+16-Mixing/control.md,31,核验程序,16-Mixing/checks/verify.py,1e3fb1fd59248c8f27872f9c0f497e0fda01da5dd6443300069f687cfbe1d0e2
+16-Mixing/control.md,63,XV 的 1、17 两入口,15-Tails/negative.md,2841b045f6dd507258e9b0658f5a34fa23d71b27872deb936fd8dd85c7bc31ab
+16-Mixing/coupling.md,20,数表,16-Mixing/checks/waves.csv,3350375c5270876e4abfdb2d26db1e2c0b1ecdb2644358b347e58fe3b1311e26
+16-Mixing/coupling.md,24,T30 的选时,14-Variance/height.md,a35a94a3c51b17487606c77019cfc2d0a3da5c12a4c749fdaff2af5c987e3f0c
+16-Mixing/passage.md,85,T38,15-Tails/components.md,6edb0e9a3483756fce1a75687a2fda22e171cbe1f4d5ef744fc461d3d04ad6a1
+16-Mixing/passage.md,96,T40 第 2 节,15-Tails/landing.md,2529bd3799e78e2a40c3bc54ffd7b371652a8d6b500f86f9ba8c3b0ca792bb46
+16-Mixing/passage.md,169,审阅复核第 2 节,16-Mixing/review.md,40ef6e58cd594668c8ae515ca9da898cd1e6d7befaa829107baec13caf75d18b
+16-Mixing/passage.md,175,XV 的式 (44),15-Tails/landing.md,2529bd3799e78e2a40c3bc54ffd7b371652a8d6b500f86f9ba8c3b0ca792bb46
+16-Mixing/passage.md,179,XV 式 (43),15-Tails/landing.md,2529bd3799e78e2a40c3bc54ffd7b371652a8d6b500f86f9ba8c3b0ca792bb46
+16-Mixing/passage.md,184,T44,16-Mixing/energy.md,9fd9a952691926cdd7cf5cd1359c4496bde1f75d7006cd905f61fe9d9d2cf70d
+16-Mixing/passage.md,184,T38 的替代路径,15-Tails/components.md,6edb0e9a3483756fce1a75687a2fda22e171cbe1f4d5ef744fc461d3d04ad6a1
+17-Landing/carry.md,18,式 (69),17-Landing/renewal.md,9858328a36ddb80d0c9ac5c92c109e53778ff71dcc676b814a3c7bd1fdaa583c
+17-Landing/carry.md,20,XVI 式 (65),16-Mixing/phase.md,f2ad7f84b3e7e9e6ca05e19681762ee0a09e5f66b864abcca48347ab053b3468
+17-Landing/carry.md,65,完整字的越界问题,17-Landing/renewal.md,9858328a36ddb80d0c9ac5c92c109e53778ff71dcc676b814a3c7bd1fdaa583c
+17-Landing/product.md,105,T43 的 S、A、J,15-Tails/transfer.md,62ca9ed5d7cfa4ee527aab3049143374710494a2dc5ef39c4596086f50b211f7
+17-Landing/product.md,122,XV 式 (52),15-Tails/transfer.md,62ca9ed5d7cfa4ee527aab3049143374710494a2dc5ef39c4596086f50b211f7
+17-Landing/product.md,122,XVI 分量替换第 2 节,16-Mixing/energy.md,9fd9a952691926cdd7cf5cd1359c4496bde1f75d7006cd905f61fe9d9d2cf70d
+18-Front/review.md,15,XVI (63),16-Mixing/phase.md,f2ad7f84b3e7e9e6ca05e19681762ee0a09e5f66b864abcca48347ab053b3468
+18-Front/review.md,33,T44,16-Mixing/energy.md,9fd9a952691926cdd7cf5cd1359c4496bde1f75d7006cd905f61fe9d9d2cf70d
+18-Front/review.md,80,XVI (65),16-Mixing/phase.md,f2ad7f84b3e7e9e6ca05e19681762ee0a09e5f66b864abcca48347ab053b3468
+18-Front/review.md,85,全枚举程序,18-Front/checks/front.py,0577284a83e87278cd72f6aeadffa1eb3cb5366ca78897f05f00a57d9f1089e1
+18-Front/tail.md,16,XV 式 (43),15-Tails/landing.md,2529bd3799e78e2a40c3bc54ffd7b371652a8d6b500f86f9ba8c3b0ca792bb46
+19-Alternation/landing.md,41,XV 式 (44),15-Tails/landing.md,2529bd3799e78e2a40c3bc54ffd7b371652a8d6b500f86f9ba8c3b0ca792bb46
+19-Alternation/landing.md,73,XV 式 (52) 的状态耦合,15-Tails/transfer.md,62ca9ed5d7cfa4ee527aab3049143374710494a2dc5ef39c4596086f50b211f7
+21-Clock/renewal.md,53,式 (175),21-Clock/constant.md,270d968edce50549f3fb9837154c5bf68362ae83672b47dee19428a040cd4f06
+23-Internal/bridge.md,33,式 (198),21-Clock/trace.md,6545e102e809e6af2138bcd00739c6f62f49e642623b2a750b9b952e609f2819
+23-Internal/bridge.md,42,T95,22-Balance/limits.md,c597539a8a745b69a00d7e52cd45aab4b9c83d5f7c57495cab57e6d505f62054
+23-Internal/bridge.md,42,式 (189),21-Clock/coupling.md,c08a91b71d26a21576e429c9a10bd955479b95cf7589aa13a5bbbd4a219db471
+24-Occupation/budget.md,20,式 (394),24-Occupation/grid.md,68d6f0354ee02cdfaca16a9df3c8a98b953a7c8c5f7ccd4d44b4e346a2fd3bf4
+24-Occupation/budget.md,38,式 (265),23-Internal/separation.md,51df5cf8243883c1a52e650f476e05b3cfb7dd56d178aa253748987d171d025a
+24-Occupation/control.md,19,式 (297),24-Occupation/critical.md,9f8e4ef3ef05ba5d51c6b2962cd5fc9ec2839bca5e324ba89f2646a987e79987
+24-Occupation/control.md,52,T120,24-Occupation/fibres.md,a8c91fbd2725daca7080b7dd27b87e86e8e745cb720858de44937f8daccf5ba7
+24-Occupation/control.md,74,程序,24-Occupation/checks/critical.cpp,c29a2d7155e369853f6345c91c2a516832fd99d94d92320986cb816a0673e81a
+24-Occupation/cutoff.md,10,T109,23-Internal/separation.md,51df5cf8243883c1a52e650f476e05b3cfb7dd56d178aa253748987d171d025a
+24-Occupation/cutoff.md,23,T109 式 (265),23-Internal/separation.md,51df5cf8243883c1a52e650f476e05b3cfb7dd56d178aa253748987d171d025a
+24-Occupation/cutoff.md,35,T115 的证明,24-Occupation/descent.md,16a29423857dc299f8dfe16dd6318d9fcf4ffd2f696e27120a6b43285633192c
+24-Occupation/density-rate.md,46,式 (203),22-Balance/kernel.md,f0e76405fc8a20870e125e05b58f308861016a185a00584d1a06d9640ea740b6
+24-Occupation/density-rate.md,46,T112 的逐段证明,24-Occupation/vector.md,4a8426ea0c0d4b30d5e1efbdc80e88774769fb346d7f543c2369b179d096d09a
+24-Occupation/density-rate.md,46,式 (200),22-Balance/kernel.md,f0e76405fc8a20870e125e05b58f308861016a185a00584d1a06d9640ea740b6
+24-Occupation/density-rate.md,48,式 (284),24-Occupation/descent.md,16a29423857dc299f8dfe16dd6318d9fcf4ffd2f696e27120a6b43285633192c
+24-Occupation/logarithms.md,82,分数程序,24-Occupation/checks/sampling.py,628fcdab774a0111eadfbcc11322eaf2a277ccf4bfa8ce6c9cebecfe2c92abbb
+24-Occupation/prefix-labels.md,54,相邻对,24-Occupation/edge-test.md,55a250b048e087aea259447e77eaad95f6aef90942d9e9ecda01774c4f1232d8
+24-Occupation/progressions.md,29,式 (297),24-Occupation/critical.md,9f8e4ef3ef05ba5d51c6b2962cd5fc9ec2839bca5e324ba89f2646a987e79987
+24-Occupation/progressions.md,34,式 (344),24-Occupation/raw.md,7017f6c0c6aa7eca58d5046a9ef96b01de5d7eb53f6160b5898be6389053b21f
+24-Occupation/progressions.md,38,式 (300),24-Occupation/fibres.md,a8c91fbd2725daca7080b7dd27b87e86e8e745cb720858de44937f8daccf5ba7
+24-Occupation/progressions.md,61,式 (344),24-Occupation/raw.md,7017f6c0c6aa7eca58d5046a9ef96b01de5d7eb53f6160b5898be6389053b21f
+24-Occupation/two-primes.md,5,上一轮的 X,23-Internal/separation.md,51df5cf8243883c1a52e650f476e05b3cfb7dd56d178aa253748987d171d025a
+24-Occupation/two-primes.md,78,式 (263),23-Internal/separation.md,51df5cf8243883c1a52e650f476e05b3cfb7dd56d178aa253748987d171d025a
+24-Occupation/two-primes.md,85,T109,23-Internal/separation.md,51df5cf8243883c1a52e650f476e05b3cfb7dd56d178aa253748987d171d025a
+24-Occupation/two-primes.md,85,T107,23-Internal/descent.md,8440acf4faef468c287db2a0f3024e003d5ac9c5b7e5cb049e01264d56c2799e

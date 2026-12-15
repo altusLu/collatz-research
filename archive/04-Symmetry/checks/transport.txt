@@ -1,0 +1,1 @@
+33 finite inequalities checked. 12 large index windows measured.

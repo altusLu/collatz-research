@@ -1,0 +1,95 @@
+﻿source,line,label,original_target,original_sha256
+11-Foundations/conditional.md,51,VIII 第 1–2 节,08-Coalescence/two-scales.md,d5fc87c6490d929a009381b1fbdea16ed48571193e812f19f5f93269744403b0
+11-Foundations/conditional.md,84,C04 的平方根递推,11-Foundations/core.md,0f2e89a4845f47b041b82349bbf332167d8506ef8e8052859793d49a1b664bff
+11-Foundations/conditional.md,122,VIII 第 5 节,08-Coalescence/two-scales.md,d5fc87c6490d929a009381b1fbdea16ed48571193e812f19f5f93269744403b0
+13-Branching/inverse.md,34,有理数表,13-Branching/checks/matrix.csv,5e431e18ed6d07d8d6c2c55edec98a66335119b9ddf5a0cc054de19364e109a9
+13-Branching/inverse.md,67,XII 的记号,12-Diagnostics/escape.md,0d51e7c77f16e9103324191e9a64226413e7e1421190a4cbcb2c9d7adc97699f
+13-Branching/inverse.md,81,XII 第 4 节,12-Diagnostics/escape.md,0d51e7c77f16e9103324191e9a64226413e7e1421190a4cbcb2c9d7adc97699f
+13-Branching/inverse.md,96,XII 第 2 节,12-Diagnostics/escape.md,0d51e7c77f16e9103324191e9a64226413e7e1421190a4cbcb2c9d7adc97699f
+13-Branching/inverse.md,121,程序,13-Branching/checks/tree.py,0f1c7380cc974b9f7cd491a51cd393173fa1466d3908e83eeb53a31d0a2ac938
+13-Branching/inverse.md,121,精确矩阵,13-Branching/checks/matrix.csv,5e431e18ed6d07d8d6c2c55edec98a66335119b9ddf5a0cc054de19364e109a9
+13-Branching/inverse.md,121,逐层双向界,13-Branching/checks/tree.csv,7c8d2d748b1fae27037979e4f72ab23682a7a15f5449295032d651da296f82bb
+13-Branching/transfer.md,33,XII 第 2 节,12-Diagnostics/criterion.md,ac7a90006a6f6ca01befe7a597e7e4b973655f882d0eeaf59fc8792b4cf17d3d
+13-Branching/transfer.md,35,XII 第 3.2 节,12-Diagnostics/criterion.md,ac7a90006a6f6ca01befe7a597e7e4b973655f882d0eeaf59fc8792b4cf17d3d
+13-Branching/transfer.md,112,VIII 第 5 节,08-Coalescence/two-scales.md,d5fc87c6490d929a009381b1fbdea16ed48571193e812f19f5f93269744403b0
+20-Flux/budget.md,14,式 (143),20-Flux/frontier.md,f2b662ae8eb1244ef29a2d41e01c6a1ef6c81b4ba44ccb241412d94919176db9
+20-Flux/budget.md,34,XIX 的交替检验,19-Alternation/gates.md,9559d86f6a25fba381f5f3fc1f4ea3a166293ea3cec7d4b8f3ef712a20e2e8c2
+20-Flux/budget.md,77,式 (83),18-Front/height.md,190c84f26dfcf86afc626445d53e72d354da586c3124e37f17680440ef7c6e95
+20-Flux/budget.md,91,式 (151)–(152),20-Flux/local.md,bdefdb49627d0dac1fc35648327af26a4cb028bb0efca1844fcea5a9b10e89e0
+20-Flux/budget.md,97,T65 式 (124),19-Alternation/flux.md,9e72c888b316dafefb1d652a1b74173317ed57d35c9cbdbe8ac57ec47ebf225c
+20-Flux/budget.md,103,T58 的 S、J,18-Front/pairs.md,9818febe6cf2592184309a9feee4c0d06e1ac39b1c5d30d656e327b389463d2e
+20-Flux/budget.md,104,B 式 (2) 的有限迟到推论,18-Front/pairs.md,9818febe6cf2592184309a9feee4c0d06e1ac39b1c5d30d656e327b389463d2e
+20-Flux/budget.md,107,精确有理数核对,20-Flux/checks/budget.csv,3878b8d9a61ec2593d1da377edf3f268c507680e3dc9c091c61b89316b7fe6e1
+20-Flux/pairs.md,14,XIX 的网格档数,19-Alternation/grid.md,ddeecbd28e576e3448ad4127c598e879a6cd819f88223d9c4215b50e9de2c48c
+20-Flux/pairs.md,39,式 (83),18-Front/height.md,190c84f26dfcf86afc626445d53e72d354da586c3124e37f17680440ef7c6e95
+20-Flux/pairs.md,44,XIII 的不重复段倒数和,13-Branching/sign.md,bc98e33893cafc1af45bcadc6fda100c968a218f797d265348d7b53b1ee26e4e
+20-Flux/pairs.md,57,T65 式 (125),19-Alternation/flux.md,9e72c888b316dafefb1d652a1b74173317ed57d35c9cbdbe8ac57ec47ebf225c
+20-Flux/pairs.md,73,S、J 条件,18-Front/pairs.md,9818febe6cf2592184309a9feee4c0d06e1ac39b1c5d30d656e327b389463d2e
+20-Flux/pairs.md,75,样本程序,20-Flux/checks/sample.py,1e95b2bdff18fe008c44c555f3a8861b7732b9bd03a13bd034bee9c8b7c256ac
+20-Flux/tail.md,18,第 XIII 轮第 1 节,13-Branching/sign.md,bc98e33893cafc1af45bcadc6fda100c968a218f797d265348d7b53b1ee26e4e
+21-Clock/third.md,54,式 (83),18-Front/height.md,190c84f26dfcf86afc626445d53e72d354da586c3124e37f17680440ef7c6e95
+21-Clock/third.md,72,B 式 (2) 的有限迟到结论,18-Front/pairs.md,9818febe6cf2592184309a9feee4c0d06e1ac39b1c5d30d656e327b389463d2e
+21-Clock/third.md,76,XVI 的正号耦合,16-Mixing/coupling.md,f1e04915c0e9f339f41496a6545d1d65ba3e20c057e2ef9642b5852f08f4b8d2
+21-Clock/third.md,76,T58,18-Front/pairs.md,9818febe6cf2592184309a9feee4c0d06e1ac39b1c5d30d656e327b389463d2e
+21-Clock/third.md,82,不重复段的统一乘积下界,13-Branching/sign.md,bc98e33893cafc1af45bcadc6fda100c968a218f797d265348d7b53b1ee26e4e
+21-Clock/trace.md,76,复算程序,21-Clock/checks/trace.py,6eacf9dbf300084ca675e9885c3f21a8f0c0a216e03ca5312f00e48e32a8d769
+23-Internal/blocks.md,92,C05 的真实标签下界,11-Foundations/core.md,0f2e89a4845f47b041b82349bbf332167d8506ef8e8052859793d49a1b664bff
+23-Internal/descent.md,25,XVI 式 (55),16-Mixing/passage.md,6d4641619eb902b03db344be323466d124c4a28442067721970db53b84b66bed
+23-Internal/descent.md,50,XVI 式 (53),16-Mixing/passage.md,6d4641619eb902b03db344be323466d124c4a28442067721970db53b84b66bed
+23-Internal/descent.md,75,T40–T41,15-Tails/landing.md,2529bd3799e78e2a40c3bc54ffd7b371652a8d6b500f86f9ba8c3b0ca792bb46
+23-Internal/descent.md,76,T53 的 (91),18-Front/tail.md,ab28eb7c93d2cacd94ab3777b995932f99f88e3b106236e5461c189880377f83
+23-Internal/descent.md,76,T57,18-Front/pairs.md,9818febe6cf2592184309a9feee4c0d06e1ac39b1c5d30d656e327b389463d2e
+23-Internal/descent.md,76,T62,19-Alternation/gates.md,9559d86f6a25fba381f5f3fc1f4ea3a166293ea3cec7d4b8f3ef712a20e2e8c2
+23-Internal/descent.md,76,T63,19-Alternation/landing.md,50a4d0de376af5f7a4df9a54c2c5b5f98bd38dff96f13536d370f120f3722c24
+23-Internal/descent.md,77,T45,16-Mixing/passage.md,6d4641619eb902b03db344be323466d124c4a28442067721970db53b84b66bed
+23-Internal/descent.md,78,T16,12-Diagnostics/escape.md,0d51e7c77f16e9103324191e9a64226413e7e1421190a4cbcb2c9d7adc97699f
+23-Internal/descent.md,88,XII 第 2 节,12-Diagnostics/escape.md,0d51e7c77f16e9103324191e9a64226413e7e1421190a4cbcb2c9d7adc97699f
+23-Internal/descent.md,90,XII 第 3 节,12-Diagnostics/escape.md,0d51e7c77f16e9103324191e9a64226413e7e1421190a4cbcb2c9d7adc97699f
+24-Occupation/all-paths.md,12,T475,24-Occupation/height-energy.md,04f29285f619110751f7f8a2ebd48a2a949c2f235889ebb80167069369b6acf4
+24-Occupation/all-paths.md,16,T428,24-Occupation/adjusted-bound.md,6046ea514b8bb4ba680f68b68fe5452aeed09e32d8a5c76f6fa4b36e304ffb68
+24-Occupation/clipped.md,51,下一页,24-Occupation/clipped-sample.md,dde3966338b518ff7abc9390e627fc05b933b287ec815ec6572270ff1e8f92e7
+24-Occupation/clock48.md,83,总览,24-Occupation/README.md,7bd6c9ba366d69c453db5841fcc7b2df8713b24d2e97308b0e722a9cdd1a4b27
+24-Occupation/cycles.md,73,T124,24-Occupation/increment.md,76c9e743e15ed99bbaf8dda2ca2446bda524ebfcfc2ccf0a3b41268a0774db62
+24-Occupation/deficit-square.md,48,下一页,24-Occupation/deficit-shift.md,ab854600245b7ee0c0ff644b4f9d76710491da359f76aaf325cfb83e47d9a24a
+24-Occupation/differences.md,26,式 (444),24-Occupation/moving.md,2d4e74bb7f4a57db92b9dea61c97ee9fb56aff10c6588ddfab0fba157102d196
+24-Occupation/differences.md,65,式 (473),24-Occupation/alignment.md,66bd7e44b8ad333b2ef711e553991b3c603c275c4002d33f42dd1ee9a8baf6d2
+24-Occupation/entrance-spikes.md,49,证书表,24-Occupation/checks/spikes.csv,8a23155e1b3872c958ef9d2700674792a302bf751209dc65c14d0ef6b63e0420
+24-Occupation/fibres.md,56,下一页,24-Occupation/pressure.md,7c8249995f9e88ce864a21e7cb9a1a467828bdd44efd2b6455aee7fb2d970409
+24-Occupation/first-pairs.md,57,T149,24-Occupation/progressions.md,a9d7d5b0a96c1efe6433cede8b21c158a68b5acaf23c2bdd31caecce873a6fe0
+24-Occupation/forward-only.md,26,T235 第 2 节,24-Occupation/power-tail.md,d8407bd534daac71ae8ea5f0234b3387ccef3aa2df0894b43467af5600ee4d40
+24-Occupation/forward-only.md,28,式 (606),24-Occupation/power-tail.md,d8407bd534daac71ae8ea5f0234b3387ccef3aa2df0894b43467af5600ee4d40
+24-Occupation/four-gate.md,45,式 (782),24-Occupation/sample-occupation.md,d044cf893c72dbbcce4735cd0cff1b8bd570cca423971157f13e71e0f141b74f
+24-Occupation/grid.md,82,程序,24-Occupation/checks/grid.py,2a3ba0d2aa3c45cc4e5571131231a94dad4930d586f6a6e2b1866a73b0a1e674
+24-Occupation/grid.md,82,表,24-Occupation/checks/grid.csv,5f1543a3ce9d0ae07e6b4d091690744e61f6ca1941f9535cb4129370296e352f
+24-Occupation/logarithms.md,82,分数程序,24-Occupation/checks/sampling.py,628fcdab774a0111eadfbcc11322eaf2a277ccf4bfa8ce6c9cebecfe2c92abbb
+24-Occupation/loss-limit.md,44,式 (349),24-Occupation/gap.md,ae24e64a7243cda17e1533c6bffa9abb2468a57bff8039c8e38f791e82f920f6
+24-Occupation/phase.md,66,下页,24-Occupation/harmonic.md,606287535fcb54146f0bd700aed3619c1ce91340c3aee16f4e7e20244d4826de
+24-Occupation/positive.md,5,T169,24-Occupation/moving.md,2d4e74bb7f4a57db92b9dea61c97ee9fb56aff10c6588ddfab0fba157102d196
+24-Occupation/primitive-test.md,41,二进制 22 位,24-Occupation/checks/primitive2_22.csv,c3a66b55a08e2f000ddb1db98a218c2b87c5b29e72f7bffafc98b7bc3049ee79
+24-Occupation/primitive-test.md,41,三进制 17 位,24-Occupation/checks/primitive3_17.csv,b075c0ebc9ff391c3f83a7b34bbe031325f2002b2abb67ff1c09d3576e7b86b0
+24-Occupation/primitive-test.md,41,二进制 8 位,24-Occupation/checks/primitive2_8.csv,099867ee50c77e0c1a4c5a9117e485d167ee07dc456de24608c7aac260bbe771
+24-Occupation/primitive-test.md,41,三进制 6 位,24-Occupation/checks/primitive3_6.csv,c177ca746b428a626ef02f08f33c09bfe782113fe0c89bde47b19c1b9dcce537
+24-Occupation/primitive-test.md,41,primitive.cpp,24-Occupation/checks/primitive.cpp,e5d85ba55e762205d1ea0585f37b7c4420799f4104234cd41a03b9469e056e8f
+24-Occupation/principal-gap.md,11,式 (439),24-Occupation/projection.md,2124e7a739112d63b6515721b9a6fd5fb7064197c69ac75d9103a6c56498017f
+24-Occupation/principal-gap.md,40,T167,24-Occupation/projection.md,2124e7a739112d63b6515721b9a6fd5fb7064197c69ac75d9103a6c56498017f
+24-Occupation/principal-gap.md,48,式 (380),24-Occupation/moments.md,c5be509defa99f5db31365eba559f15c4c1ad11a7a57d9158a3109b880b5bf49
+24-Occupation/principal-gap.md,77,数据表,24-Occupation/checks/gaps.csv,8cbcc35151b2f64d7ee4bcbd6c446f038d729b7efae31ef429302ab2c331cf5b
+24-Occupation/reciprocal.md,69,整数与分数核验,24-Occupation/checks/reciprocal.py,83a112ef9ee2f94cb0b6a6b7b63c10f294ea3d49cb5214b99fe9b67a85867736
+24-Occupation/relative-columns.md,25,式 (390),24-Occupation/progressions.md,a9d7d5b0a96c1efe6433cede8b21c158a68b5acaf23c2bdd31caecce873a6fe0
+24-Occupation/second.md,15,T169,24-Occupation/moving.md,2d4e74bb7f4a57db92b9dea61c97ee9fb56aff10c6588ddfab0fba157102d196
+24-Occupation/second.md,27,式 (446),24-Occupation/moving.md,2d4e74bb7f4a57db92b9dea61c97ee9fb56aff10c6588ddfab0fba157102d196
+24-Occupation/sharper.md,15,式 (385),24-Occupation/integer.md,b5c8aa802eaf70050098950f5c5780f480ba6d3d0ca9759dc6fd4a3880c03daa
+24-Occupation/sharper.md,21,式 (381),24-Occupation/moments.md,c5be509defa99f5db31365eba559f15c4c1ad11a7a57d9158a3109b880b5bf49
+24-Occupation/sharper.md,21,式 (387),24-Occupation/integer.md,b5c8aa802eaf70050098950f5c5780f480ba6d3d0ca9759dc6fd4a3880c03daa
+24-Occupation/sharper.md,68,式 (356),24-Occupation/bands.md,1c49dbab74c1143be778594d6cd3638a32aaf108d93d471b3164ab3d70922112
+24-Occupation/sharper.md,81,分数程序,24-Occupation/checks/integer.py,985875e4167877542c095eb52b5a438b97989868cc5d2d0767f78fc53a8758e0
+24-Occupation/sharper.md,99,T118,24-Occupation/critical.md,9f8e4ef3ef05ba5d51c6b2962cd5fc9ec2839bca5e324ba89f2646a987e79987
+24-Occupation/sharper.md,99,式 (344),24-Occupation/raw.md,7017f6c0c6aa7eca58d5046a9ef96b01de5d7eb53f6160b5898be6389053b21f
+24-Occupation/six-blocks.md,52,式 (584),24-Occupation/ternary-six.md,768930b8e00addb9fc10b1c6c0e96c41a7d0ecf028a19751a116ab8a45c41d67
+24-Occupation/six-blocks.md,63,整数和有理对数核验,24-Occupation/checks/ternary.py,f7fb6f92fd071bec5ed931d9bae6b1004016537a631dc48e4d639bbb1fd19e53
+24-Occupation/source.md,22,式 (292),24-Occupation/window.md,974462f0bc390bfe6cfb40b863cd251f924acecdcaf0dd7594fe230c18006ad1
+24-Occupation/source.md,30,T118,24-Occupation/critical.md,9f8e4ef3ef05ba5d51c6b2962cd5fc9ec2839bca5e324ba89f2646a987e79987
+24-Occupation/source.md,42,"\ln X,\infty)$。现在要取两端等式，先扣除 $x\le X$ 多出的 $1/X$，其推送后普通 $\ell^2$ 范数至多 1。对 $j>\sqrt n\ln n$ 仍有指数尾界。对 $j\le\sqrt n\ln n$，如 [T117 第 3 节",24-Occupation/window.md,974462f0bc390bfe6cfb40b863cd251f924acecdcaf0dd7594fe230c18006ad1
+24-Occupation/source.md,46,"a,\infty)$ 上，$\Psi$ 及其导数都有高斯型尾部，[T118 第 3 节",24-Occupation/critical.md,9f8e4ef3ef05ba5d51c6b2962cd5fc9ec2839bca5e324ba89f2646a987e79987
+24-Occupation/stopped.md,40,式 (444),24-Occupation/moving.md,2d4e74bb7f4a57db92b9dea61c97ee9fb56aff10c6588ddfab0fba157102d196
+24-Occupation/terminal-test.md,44,T541,24-Occupation/middle-test.md,3bdfab46fda70478a2dc36f120cf1716d054f0cc5253835e974e53ebb2a478cc

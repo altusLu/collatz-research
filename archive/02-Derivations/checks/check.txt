@@ -1,0 +1,19 @@
+pair 1 min 1 0.75
+pair 2 min 2 1.125
+pair 3 min 6 2.531
+pair 4 min 10 3.164
+pair 5 min 12 2.848
+pair 6 min 18 3.204
+pair 7 min 70 9.344
+pair 8 min 84 8.409
+pair 9 min 308 23.126
+pair 10 min 392 22.075
+pair 11 min 572 24.158
+pair 12 min 754 23.884
+pair 13 min 988 23.472
+pair 14 min 1330 23.698
+pair 15 min 1750 23.386
+pair 16 min 2350 23.553
+total 786388
+clock tests 2046
+Height tests passed.

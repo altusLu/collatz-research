@@ -1,0 +1,25 @@
+﻿source,line,label,original_target,original_sha256
+21-Clock/renewal.md,37,Q 的定义,13-Branching/transfer.md,9fce1133338c298d2807441da7763b7de27ad348c6d898f34d5826a6f071fd6c
+21-Clock/renewal.md,53,式 (175),21-Clock/constant.md,270d968edce50549f3fb9837154c5bf68362ae83672b47dee19428a040cd4f06
+23-Internal/blocks.md,81,XII 第 2 节,12-Diagnostics/inputs.md,28ccf1e04d8d70b6f427da6e60a02bf25fa7d5b32faa9b01120ce243cb859ef8
+23-Internal/blocks.md,90,XI 第 5 节,11-Foundations/conditional.md,887a7d55f7256071b83969c58736d9211b1b72278962774997ce12aec282f034
+23-Internal/blocks.md,92,C05 的真实标签下界,11-Foundations/core.md,0f2e89a4845f47b041b82349bbf332167d8506ef8e8052859793d49a1b664bff
+23-Internal/mixing.md,66,T20,13-Branching/transfer.md,9fce1133338c298d2807441da7763b7de27ad348c6d898f34d5826a6f071fd6c
+24-Occupation/clock48.md,83,总览,24-Occupation/README.md,7bd6c9ba366d69c453db5841fcc7b2df8713b24d2e97308b0e722a9cdd1a4b27
+24-Occupation/control.md,19,式 (297),24-Occupation/critical.md,9f8e4ef3ef05ba5d51c6b2962cd5fc9ec2839bca5e324ba89f2646a987e79987
+24-Occupation/control.md,52,T120,24-Occupation/fibres.md,a8c91fbd2725daca7080b7dd27b87e86e8e745cb720858de44937f8daccf5ba7
+24-Occupation/control.md,74,程序,24-Occupation/checks/critical.cpp,c29a2d7155e369853f6345c91c2a516832fd99d94d92320986cb816a0673e81a
+24-Occupation/cycles.md,73,T124,24-Occupation/increment.md,76c9e743e15ed99bbaf8dda2ca2446bda524ebfcfc2ccf0a3b41268a0774db62
+24-Occupation/cycles.md,73,式 (220),22-Balance/limits.md,c597539a8a745b69a00d7e52cd45aab4b9c83d5f7c57495cab57e6d505f62054
+24-Occupation/cycles.md,82,T111,24-Occupation/interval.md,d7812ce105549ac3034aaaa3a7e5af840c0114e477b7e56894f8fc2c8accf1bd
+24-Occupation/grid.md,82,程序,24-Occupation/checks/grid.py,2a3ba0d2aa3c45cc4e5571131231a94dad4930d586f6a6e2b1866a73b0a1e674
+24-Occupation/grid.md,82,表,24-Occupation/checks/grid.csv,5f1543a3ce9d0ae07e6b4d091690744e61f6ca1941f9535cb4129370296e352f
+24-Occupation/reciprocal.md,11,式 (274),24-Occupation/interval.md,d7812ce105549ac3034aaaa3a7e5af840c0114e477b7e56894f8fc2c8accf1bd
+24-Occupation/reciprocal.md,69,整数与分数核验,24-Occupation/checks/reciprocal.py,83a112ef9ee2f94cb0b6a6b7b63c10f294ea3d49cb5214b99fe9b67a85867736
+24-Occupation/terminal-test.md,44,T541,24-Occupation/middle-test.md,3bdfab46fda70478a2dc36f120cf1716d054f0cc5253835e974e53ebb2a478cc
+25-Inverse/carry.md,373,整数复核,25-Inverse/checks/audit.py,68660d17b674f0ee9d1208b53cfff4a8aa6d28bdd8064627c7cab6b98685aaec
+25-Inverse/moments.md,7,早期固定深度证明,24-Occupation/digit-pressure.md,9612cd03905b4038d71b13e78252e20851a732a18f60795a1d83dbd2f9fef14b
+25-Inverse/moments.md,195,高源配对,24-Occupation/pair-exponent.md,e301ffdf394facf6a5b98f99ab76105a5ebda27212ecdc19b7bf95bbb53e5db0
+25-Inverse/window.md,80,Python,25-Inverse/checks/audit.py,68660d17b674f0ee9d1208b53cfff4a8aa6d28bdd8064627c7cab6b98685aaec
+25-Inverse/window.md,136,有理数复核,25-Inverse/checks/audit.py,68660d17b674f0ee9d1208b53cfff4a8aa6d28bdd8064627c7cab6b98685aaec
+25-Inverse/window.md,152,T208,24-Occupation/prefix-control.md,c8f727380f78f507504cbd59221229b4f6ab70de706577e44cb5a4f0712726e5

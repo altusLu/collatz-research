@@ -1,0 +1,111 @@
+﻿source,line,label,original_target,original_sha256
+08-Coalescence/README.md,3,总览第 5 页,Collatz-Progress.pdf,9a62409ba7ef6e9a31b8245cf55e8bbb53fb2aa2a4256a6746a865efa69952cc
+08-Coalescence/README.md,3,笔记 VI 第 7–12 页,06-Entry/Collatz-Entry.pdf,77b4cfcf9f1fa8137ea602735b5d8a0b40a75bdf7285f0ba65139c57f30d4500
+08-Coalescence/README.md,3,返回研究索引,LIBRARY.md,c2de9aa845dccc1c28251c6944a0f6906c7bb2acc9f591ea43bc1517a1a062d8
+09-Predecessors/README.md,3,笔记 VII 第 7 页,07-Tensor/Collatz-Tensor.pdf,d2efc12caf75ab25850b5988f0afe28bf7c6c658ae9b35b6dc226ff6977516c0
+09-Predecessors/README.md,3,原始枚举,07-Tensor/checks/paths.py,0ce5ee5a0d46ddc74b2360f393ebf0e5f7080a95cdb6c6e36e8e010b9a3bc92e
+09-Predecessors/README.md,3,返回研究索引,LIBRARY.md,c2de9aa845dccc1c28251c6944a0f6906c7bb2acc9f591ea43bc1517a1a062d8
+09-Predecessors/README.md,93,原表,07-Tensor/checks/paths.log,a7351795e71ef43e3a9f239e287a4f49b879b91c2b610d4b26991a128e8deab0
+11-Foundations/core.md,52,III 第 7 页,03-Joint/Collatz-Joint.pdf,14505e6ff2bc0daa8f000bd18d65ebd23188829a98ef0040739cb468467b1c0a
+11-Foundations/core.md,98,III 第 2–3 页,03-Joint/Collatz-Joint.pdf,14505e6ff2bc0daa8f000bd18d65ebd23188829a98ef0040739cb468467b1c0a
+11-Foundations/core.md,98,第 8 页,03-Joint/Collatz-Joint.pdf,14505e6ff2bc0daa8f000bd18d65ebd23188829a98ef0040739cb468467b1c0a
+12-Diagnostics/escape.md,64,有限证书,06-Entry/checks/certificate.py,d2d3f537cde2b6090a5cbfd7859c8f53ae28d508219a63870649868fbb6f1b10
+13-Branching/clocks.md,70,原始整数表,13-Branching/checks/lower.csv,4b6cb41dc3a6eacb09e6368e78bbbc06e07090ed2e3d5124b26546597adba13c
+13-Branching/inverse.md,34,有理数表,13-Branching/checks/matrix.csv,5e431e18ed6d07d8d6c2c55edec98a66335119b9ddf5a0cc054de19364e109a9
+13-Branching/inverse.md,121,程序,13-Branching/checks/tree.py,0f1c7380cc974b9f7cd491a51cd393173fa1466d3908e83eeb53a31d0a2ac938
+13-Branching/inverse.md,121,精确矩阵,13-Branching/checks/matrix.csv,5e431e18ed6d07d8d6c2c55edec98a66335119b9ddf5a0cc054de19364e109a9
+13-Branching/inverse.md,121,逐层双向界,13-Branching/checks/tree.csv,7c8d2d748b1fae27037979e4f72ab23682a7a15f5449295032d651da296f82bb
+13-Branching/lower.md,18,T26,13-Branching/pairs.md,c27d2db756f1829f3396af2252e0c025fe36768cfb2db09beadce11c93437d46
+13-Branching/lower.md,56,T26 的奇模数式 (11),13-Branching/pairs.md,c27d2db756f1829f3396af2252e0c025fe36768cfb2db09beadce11c93437d46
+13-Branching/lower.md,81,精确表,13-Branching/checks/lower.csv,4b6cb41dc3a6eacb09e6368e78bbbc06e07090ed2e3d5124b26546597adba13c
+13-Branching/lower.md,81,枚举,13-Branching/checks/lower.cpp,22442297d98b64c2d9798c2693965ab77931a296e6edd44b680efa4447cd2a2c
+13-Branching/lower.md,81,独立核验,13-Branching/checks/lower.py,8d59d5291bf6f8922ef42797d31a6d3d0c96bb8fe36de4410600e0b1a1ada934
+13-Branching/sign.md,43,逐层表,13-Branching/checks/tree.csv,7c8d2d748b1fae27037979e4f72ab23682a7a15f5449295032d651da296f82bb
+14-Variance/bit.md,54,3 至 31 的有限证书,14-Variance/checks/verify.py,58689bbc604aeca7b4d1df71be886970ca22558bd6ebda09adc477c4e0e1eec8
+14-Variance/bit.md,72,有序对表,14-Variance/checks/gap.csv,dfaa8f4321a1ae258ccc49ad567af5f4dccba6b3f335ad7491d2be7dda1f92dc
+14-Variance/height.md,56,有限验证,14-Variance/checks/residues.csv,16ccfd172a8814a5060e6eed810f424c5cd6a869f472f09dde2f022c96de5095
+14-Variance/mod4.md,61,程序,14-Variance/checks/verify.py,58689bbc604aeca7b4d1df71be886970ca22558bd6ebda09adc477c4e0e1eec8
+14-Variance/mod4.md,120,时钟枚举,14-Variance/checks/windows.cpp,8861d5578ce3c1be111324192fa3b113c77bb55982620bd78179c54280a7899a
+14-Variance/mod4.md,148,数值表,14-Variance/checks/residues.csv,16ccfd172a8814a5060e6eed810f424c5cd6a869f472f09dde2f022c96de5095
+14-Variance/windows.md,27,T26 第 3 节,13-Branching/pairs.md,c27d2db756f1829f3396af2252e0c025fe36768cfb2db09beadce11c93437d46
+15-Tails/components.md,69,T37,15-Tails/arithmetic.md,aab78fcf62e038a8e29cc4d0593f5c9e3ab5d4f5cb8e51505ad686da72b0007f
+15-Tails/landing.md,65,式 (36),15-Tails/arithmetic.md,aab78fcf62e038a8e29cc4d0593f5c9e3ab5d4f5cb8e51505ad686da72b0007f
+15-Tails/landing.md,102,式 (34),15-Tails/arithmetic.md,aab78fcf62e038a8e29cc4d0593f5c9e3ab5d4f5cb8e51505ad686da72b0007f
+15-Tails/landing.md,112,T37,15-Tails/arithmetic.md,aab78fcf62e038a8e29cc4d0593f5c9e3ab5d4f5cb8e51505ad686da72b0007f
+15-Tails/negative.md,71,式 (34),15-Tails/arithmetic.md,aab78fcf62e038a8e29cc4d0593f5c9e3ab5d4f5cb8e51505ad686da72b0007f
+16-Mixing/control.md,31,核验程序,16-Mixing/checks/verify.py,1e3fb1fd59248c8f27872f9c0f497e0fda01da5dd6443300069f687cfbe1d0e2
+16-Mixing/coupling.md,20,数表,16-Mixing/checks/waves.csv,3350375c5270876e4abfdb2d26db1e2c0b1ecdb2644358b347e58fe3b1311e26
+16-Mixing/energy.md,19,XV 乘积式,15-Tails/arithmetic.md,aab78fcf62e038a8e29cc4d0593f5c9e3ab5d4f5cb8e51505ad686da72b0007f
+16-Mixing/energy.md,90,XIV 已验证范围,14-Variance/checks/windows.cpp,8861d5578ce3c1be111324192fa3b113c77bb55982620bd78179c54280a7899a
+16-Mixing/passage.md,169,审阅复核第 2 节,16-Mixing/review.md,40ef6e58cd594668c8ae515ca9da898cd1e6d7befaa829107baec13caf75d18b
+16-Mixing/phase.md,68,推前数据,16-Mixing/checks/push.csv,bdc990b03f406551e943a06796aa0aa0cf3b6eea167c760e45fd01270f6d9764
+17-Landing/carry.md,18,式 (69),17-Landing/renewal.md,9858328a36ddb80d0c9ac5c92c109e53778ff71dcc676b814a3c7bd1fdaa583c
+17-Landing/carry.md,65,完整字的越界问题,17-Landing/renewal.md,9858328a36ddb80d0c9ac5c92c109e53778ff71dcc676b814a3c7bd1fdaa583c
+18-Front/review.md,85,全枚举程序,18-Front/checks/front.py,0577284a83e87278cd72f6aeadffa1eb3cb5366ca78897f05f00a57d9f1089e1
+19-Alternation/flux.md,27,XV (34),15-Tails/arithmetic.md,aab78fcf62e038a8e29cc4d0593f5c9e3ab5d4f5cb8e51505ad686da72b0007f
+19-Alternation/grid.md,81,枚举表,19-Alternation/checks/grid.csv,32db08abd8ae3c100b935c8213b5d67f683b8ab5cabefbf4ee85484bcdd01611
+20-Flux/budget.md,107,精确有理数核对,20-Flux/checks/budget.csv,3878b8d9a61ec2593d1da377edf3f268c507680e3dc9c091c61b89316b7fe6e1
+20-Flux/frontier.md,83,逐类复算,20-Flux/checks/atoms.csv,f8200ec68ce194cb35219c220c5cf1986334caff6b033ba0dc6b4b6bc8871712
+20-Flux/frontier.md,83,偏移证书,20-Flux/checks/offsets.csv,7d6960fe311b347f8b714b39964b8ae4cad1710089cb83b560a63e79838229dc
+20-Flux/local.md,70,小规模表,20-Flux/checks/local.csv,e2336a686c6fa66a337ec141d27e7c0c2d339b399e1ae3376ee896c7dc2151ee
+20-Flux/pairs.md,75,样本程序,20-Flux/checks/sample.py,1e95b2bdff18fe008c44c555f3a8861b7732b9bd03a13bd034bee9c8b7c256ac
+21-Clock/trace.md,76,复算程序,21-Clock/checks/trace.py,6eacf9dbf300084ca675e9885c3f21a8f0c0a216e03ca5312f00e48e32a8d769
+24-Occupation/all-paths.md,12,T475,24-Occupation/height-energy.md,04f29285f619110751f7f8a2ebd48a2a949c2f235889ebb80167069369b6acf4
+24-Occupation/all-paths.md,16,T428,24-Occupation/adjusted-bound.md,6046ea514b8bb4ba680f68b68fe5452aeed09e32d8a5c76f6fa4b36e304ffb68
+24-Occupation/arrival-feedback.md,108,构造程序,24-Occupation/checks/long_window.py,a75642a336187e0590e277f0e1ca49e846ef23f937d69e31f0407388077e9854
+24-Occupation/arrival-feedback.md,108,另一实现,24-Occupation/checks/feedback_check.py,5a9c752d4999f5697cf659adbf16bb519af1857d7ea07fabc44614d307f5df53
+24-Occupation/clipped.md,51,下一页,24-Occupation/clipped-sample.md,dde3966338b518ff7abc9390e627fc05b933b287ec815ec6572270ff1e8f92e7
+24-Occupation/clock48.md,83,总览,24-Occupation/README.md,7bd6c9ba366d69c453db5841fcc7b2df8713b24d2e97308b0e722a9cdd1a4b27
+24-Occupation/control.md,19,式 (297),24-Occupation/critical.md,9f8e4ef3ef05ba5d51c6b2962cd5fc9ec2839bca5e324ba89f2646a987e79987
+24-Occupation/control.md,74,程序,24-Occupation/checks/critical.cpp,c29a2d7155e369853f6345c91c2a516832fd99d94d92320986cb816a0673e81a
+24-Occupation/deficit-square.md,40,式 (613),24-Occupation/ring-floor.md,86725fc7cc6fcb2316cb6848c25894c219b7ec5e6be2b5cdc15b37c8dee5ffd5
+24-Occupation/deficit-square.md,48,下一页,24-Occupation/deficit-shift.md,ab854600245b7ee0c0ff644b4f9d76710491da359f76aaf325cfb83e47d9a24a
+24-Occupation/differences.md,26,式 (444),24-Occupation/moving.md,2d4e74bb7f4a57db92b9dea61c97ee9fb56aff10c6588ddfab0fba157102d196
+24-Occupation/differences.md,65,式 (473),24-Occupation/alignment.md,66bd7e44b8ad333b2ef711e553991b3c603c275c4002d33f42dd1ee9a8baf6d2
+24-Occupation/endpoint.md,73,二次表,24-Occupation/checks/quadratic.py,2a462655d5239456e375cd57cfa81ac63cb6597744fc0a2e9e9a6293accdb256
+24-Occupation/endpoint.md,86,数表,24-Occupation/checks/long_window.csv,d09655c6ee5999d9ca16593c8d832113f310fa9c13b7ee74bf42f909cad767c3
+24-Occupation/endpoint.md,86,正向计算与反向构造,24-Occupation/checks/long_window.py,a75642a336187e0590e277f0e1ca49e846ef23f937d69e31f0407388077e9854
+24-Occupation/endpoint.md,86,两种证书的独立检查,24-Occupation/checks/feedback_check.py,5a9c752d4999f5697cf659adbf16bb519af1857d7ea07fabc44614d307f5df53
+24-Occupation/entrance-law.md,57,T238,24-Occupation/ring-floor.md,86725fc7cc6fcb2316cb6848c25894c219b7ec5e6be2b5cdc15b37c8dee5ffd5
+24-Occupation/entrance-spikes.md,49,证书表,24-Occupation/checks/spikes.csv,8a23155e1b3872c958ef9d2700674792a302bf751209dc65c14d0ef6b63e0420
+24-Occupation/four-blocks.md,53,有理数核验,24-Occupation/checks/four.py,93358fa528b7f01a3f497828e424108e755fab3c2ba06ebe06f36dd1c9111099
+24-Occupation/grid.md,82,程序,24-Occupation/checks/grid.py,2a3ba0d2aa3c45cc4e5571131231a94dad4930d586f6a6e2b1866a73b0a1e674
+24-Occupation/grid.md,82,表,24-Occupation/checks/grid.csv,5f1543a3ce9d0ae07e6b4d091690744e61f6ca1941f9535cb4129370296e352f
+24-Occupation/harmonic-mean.md,50,小表,24-Occupation/checks/harmonic6.csv,8ad82d90d654effc16f2299d05c7317dc1d7377932ac6bc2fe26047981a1fd0c
+24-Occupation/high-price.md,91,程序,24-Occupation/checks/price.cpp,aad0a4901543c0efcb55fb16f97075bccac4654a52bae3308ce87e13bef19752
+24-Occupation/high-price.md,95,复核程序,24-Occupation/checks/price.py,9371dd9eb595b7587ad3490ed7a1ddfe91bc705e77c55bf50927f7a3d5760d02
+24-Occupation/logarithms.md,82,分数程序,24-Occupation/checks/sampling.py,628fcdab774a0111eadfbcc11322eaf2a277ccf4bfa8ce6c9cebecfe2c92abbb
+24-Occupation/loss-limit.md,44,式 (349),24-Occupation/gap.md,ae24e64a7243cda17e1533c6bffa9abb2468a57bff8039c8e38f791e82f920f6
+24-Occupation/phase.md,66,下页,24-Occupation/harmonic.md,606287535fcb54146f0bd700aed3619c1ce91340c3aee16f4e7e20244d4826de
+24-Occupation/positive.md,5,T169,24-Occupation/moving.md,2d4e74bb7f4a57db92b9dea61c97ee9fb56aff10c6588ddfab0fba157102d196
+24-Occupation/prefix-labels.md,54,相邻对,24-Occupation/edge-test.md,55a250b048e087aea259447e77eaad95f6aef90942d9e9ecda01774c4f1232d8
+24-Occupation/pressure.md,55,程序,24-Occupation/checks/pressure.py,1be8ce88318715e94481e8a77ae6509c15b563cda1e2184c5ca7ee2afae3cd9d
+24-Occupation/pressure.md,55,表,24-Occupation/checks/pressure.csv,392181ea7adec5dded1a0005064996077af60d9ef16a3632ce03fa04d3b5430a
+24-Occupation/principal-gap.md,11,式 (439),24-Occupation/projection.md,2124e7a739112d63b6515721b9a6fd5fb7064197c69ac75d9103a6c56498017f
+24-Occupation/principal-gap.md,40,T167,24-Occupation/projection.md,2124e7a739112d63b6515721b9a6fd5fb7064197c69ac75d9103a6c56498017f
+24-Occupation/principal-gap.md,48,式 (380),24-Occupation/moments.md,c5be509defa99f5db31365eba559f15c4c1ad11a7a57d9158a3109b880b5bf49
+24-Occupation/principal-gap.md,77,数据表,24-Occupation/checks/gaps.csv,8cbcc35151b2f64d7ee4bcbd6c446f038d729b7efae31ef429302ab2c331cf5b
+24-Occupation/quadratic-grid.md,40,整数脚本,24-Occupation/checks/quadratic.py,2a462655d5239456e375cd57cfa81ac63cb6597744fc0a2e9e9a6293accdb256
+24-Occupation/quarter.md,42,53 位表,24-Occupation/checks/price53.csv,5b3a79af57b88dbe3a8b8f8fbad8f638cb0395bf9028d3127eec9f8ae4f58ade
+24-Occupation/quarter.md,49,T557 的延迟与放大比较,24-Occupation/nearest-limit.md,b67c9de79b04467e4f9b7d2ff74fb946e7cb4311a99b86a93cc149ae1dd171f3
+24-Occupation/rate-sum.md,59,旧表 (642),24-Occupation/reciprocal-tail.md,2198658a329a86304591d8dd70344df5095ed05487d4a12798cbb227811093a9
+24-Occupation/raw.md,19,T118,24-Occupation/critical.md,9f8e4ef3ef05ba5d51c6b2962cd5fc9ec2839bca5e324ba89f2646a987e79987
+24-Occupation/raw.md,53,T131 的核恒等式,24-Occupation/harmonic.md,606287535fcb54146f0bd700aed3619c1ce91340c3aee16f4e7e20244d4826de
+24-Occupation/reciprocal.md,69,整数与分数核验,24-Occupation/checks/reciprocal.py,83a112ef9ee2f94cb0b6a6b7b63c10f294ea3d49cb5214b99fe9b67a85867736
+24-Occupation/second.md,15,T169,24-Occupation/moving.md,2d4e74bb7f4a57db92b9dea61c97ee9fb56aff10c6588ddfab0fba157102d196
+24-Occupation/second.md,27,式 (446),24-Occupation/moving.md,2d4e74bb7f4a57db92b9dea61c97ee9fb56aff10c6588ddfab0fba157102d196
+24-Occupation/sharper.md,15,式 (385),24-Occupation/integer.md,b5c8aa802eaf70050098950f5c5780f480ba6d3d0ca9759dc6fd4a3880c03daa
+24-Occupation/sharper.md,21,式 (381),24-Occupation/moments.md,c5be509defa99f5db31365eba559f15c4c1ad11a7a57d9158a3109b880b5bf49
+24-Occupation/sharper.md,21,式 (387),24-Occupation/integer.md,b5c8aa802eaf70050098950f5c5780f480ba6d3d0ca9759dc6fd4a3880c03daa
+24-Occupation/sharper.md,68,式 (356),24-Occupation/bands.md,1c49dbab74c1143be778594d6cd3638a32aaf108d93d471b3164ab3d70922112
+24-Occupation/sharper.md,81,分数程序,24-Occupation/checks/integer.py,985875e4167877542c095eb52b5a438b97989868cc5d2d0767f78fc53a8758e0
+24-Occupation/sharper.md,99,T118,24-Occupation/critical.md,9f8e4ef3ef05ba5d51c6b2962cd5fc9ec2839bca5e324ba89f2646a987e79987
+24-Occupation/six-blocks.md,52,式 (584),24-Occupation/ternary-six.md,768930b8e00addb9fc10b1c6c0e96c41a7d0ecf028a19751a116ab8a45c41d67
+24-Occupation/six-blocks.md,63,整数和有理对数核验,24-Occupation/checks/ternary.py,f7fb6f92fd071bec5ed931d9bae6b1004016537a631dc48e4d639bbb1fd19e53
+24-Occupation/stopped.md,40,式 (444),24-Occupation/moving.md,2d4e74bb7f4a57db92b9dea61c97ee9fb56aff10c6588ddfab0fba157102d196
+24-Occupation/suffix.md,34,42 位直方图,24-Occupation/checks/histogram.csv,20bef692d87a284039bf4020b90edcbd1800fa06955135056610f7406cb9698a
+24-Occupation/terminal-test.md,44,T541,24-Occupation/middle-test.md,3bdfab46fda70478a2dc36f120cf1716d054f0cc5253835e974e53ebb2a478cc
+25-Inverse/carry.md,373,整数复核,25-Inverse/checks/audit.py,68660d17b674f0ee9d1208b53cfff4a8aa6d28bdd8064627c7cab6b98685aaec
+25-Inverse/sieve.md,112,证书,25-Inverse/checks/audit.py,68660d17b674f0ee9d1208b53cfff4a8aa6d28bdd8064627c7cab6b98685aaec
+25-Inverse/window.md,80,Python,25-Inverse/checks/audit.py,68660d17b674f0ee9d1208b53cfff4a8aa6d28bdd8064627c7cab6b98685aaec
+25-Inverse/window.md,136,有理数复核,25-Inverse/checks/audit.py,68660d17b674f0ee9d1208b53cfff4a8aa6d28bdd8064627c7cab6b98685aaec

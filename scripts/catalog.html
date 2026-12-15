@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-@@HASH@@'; base-uri 'none'; form-action 'none'">
+<title>研究归档 · 考拉兹研究</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#17323a;background:#f9faf6;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+main,nav{width:min(94%,1060px);margin:auto}nav,header,.bar,.meta,.foot,.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px}nav,header,.foot{justify-content:space-between}a{color:#115947;text-underline-offset:4px}a:hover{color:#934325}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #cb7230;outline-offset:3px}
+nav{padding:22px 0;border-bottom:1px solid #b8cdc4;font-size:14px}header{padding:28px 0 22px}h1{font-size:31px;margin:0 0 5px}p{margin:.35em 0}.muted,.meta,.foot{color:#4a6066;font-size:14px}.bar{gap:10px;margin:15px 0}.bar>*{font:inherit;border:1px solid #9bbab0;border-radius:5px;background:white;padding:10px 13px;min-width:0;color:#163a38}
+input{flex:1 1 340px}select{flex:0 1 auto}button{font:inherit;border:1px solid #a9c7bc;background:#fff;border-radius:5px;color:#1b5442;cursor:pointer;padding:7px 15px}button[aria-pressed=true],button:hover{color:white;background:#115947}button:disabled{opacity:.45;cursor:default}article{padding:19px 0;border-bottom:1px solid #ccdad4}#results{border-top:2px solid #346353}h2{font-size:18px;margin:7px 0}h2 a{text-decoration:none}h2 a:hover{text-decoration:underline}.meta strong{font:700 16px ui-monospace,Consolas,monospace;color:#105442;background:#e1eee6;border-radius:3px;padding:3px 8px}.meta .open{color:#90401d;font-weight:700}.foot{margin:15px auto 32px}.actions{gap:8px}.label{color:#56736f;padding-right:10px;font-size:14px}
+@media(max-width:680px){main,nav{width:90%}header{padding:14px 0}h1{font-size:25px}select{flex:1 1 40%}.bar{font-size:15px}.actions{font-size:14px}article{font-size:15px}nav{padding:16px 0}button{padding:7px 10px}}
+</style>
+</head>
+<body>
+<nav><a href="../index.html">← 考拉兹研究</a><div class="actions"><a href="LIBRARY.md">按研究阶段</a><a href="TRACKS.md">双轨总表</a><a href="../projects/collatz-main/index.html">主线阅读</a></div></nav>
+<main>
+<header><div><h1>历史归档 · I–XXV</h1><p class="muted">检索 581 个编号，回查研究时的命题、输入与边界。历史判断保留原有时点。</p></div><a href="../projects/collatz-main/index.html#eq-221">式（221）与当前缺口 ↗</a></header>
+<div id="filters" class="actions">
+<button data-view="all">全部</button><button data-view="core">无条件核心</button><button data-view="open">待证</button><button data-view="progress">XXIV 复盘</button><button data-view="criteria">164 项判据</button>
+</div>
+<div class="bar"><input id="q" type="search" placeholder="检索编号、公式、主题或边界" aria-label="检索"><select aria-label="按复盘作用" id="role"><option value="">所有作用</option></select><select aria-label="按研究阶段" id="stage"><option value="">所有阶段</option></select><button id="reset">清除</button></div>
+<div class="foot"><span id="count" role="status"></span><a href="24-Occupation/checks/progress.csv">下载复盘表 ↗</a></div>
+<div id="results"></div><div class="foot"><button id="prev">上一页</button><a href="#filters">返回筛选</a><button id="next">下一页</button></div>
+<noscript><a href="TRACKS.md">打开 Markdown 总表</a></noscript>
+</main>
+<script type="application/json" id="entries">@@DATA@@</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), rows=JSON.parse($('entries').textContent);
+const stage=r=>r.path.includes('/')?r.path.split('/')[0]:'TRACKS.md';
+for(const key of ['role','stage']){
+  const values=[...new Set(rows.map(x=>key==='role'?x.role:stage(x)).filter(Boolean))].sort();
+  for(const v of values)$(key).add(new Option(v,v));
+}
+const modes={all:()=>true,core:r=>r.id.startsWith('C'),open:r=>r.status==='待证',progress:r=>Boolean(r.role),criteria:r=>['直接改写','换观测量','简化测量','减少估计负担'].includes(r.role)};
+const el=(tag,txt,cls='')=>{const n=document.createElement(tag);n.textContent=txt;n.className=cls;return n};
+let mode='all', page=0;
+function draw(){
+  for(const b of document.querySelectorAll('[data-view]'))b.setAttribute('aria-pressed',String(mode===b.dataset.view));
+  const words=$('q').value.trim().toLowerCase().split(/\s+/), role=$('role').value, unit=$('stage').value;
+  const hits=rows.filter(r=>modes[mode](r)&&(!role||r.role===role)&&(!unit||stage(r)===unit)&&words.every(q=>/^[ct]\d+$/.test(q)?r.id.toLowerCase()===q:Object.values(r).join(' ').toLowerCase().includes(q)));
+  const pages=Math.max(1,Math.ceil(hits.length/24));
+  page=Math.max(0,Math.min(page,pages-1));
+  $('results').replaceChildren();
+  $('count').textContent='匹配 '+hits.length+' 项　·　第 '+(page+1)+' / '+pages+' 页';
+  $('prev').disabled=page===0;$('next').disabled=page+1>=pages;
+  if(!hits.length)$('results').append(el('p','没有匹配项。可以清除筛选，或按 T95 这样的编号重试。'));
+  for(const r of hits.slice(page*24,page*24+24)){
+    const article=el('article',''), label=el('div','','meta'), header=el('h2',''), a=el('a',r.claim+' ↗');
+    label.append(el('strong',r.id),el('span',r.status,r.status==='待证'?'open':''),el('span',stage(r)));
+    if(r.role)label.append(el('span',r.role));
+    a.href=r.path;header.append(a);article.append(label,header);
+    for(const [key,caption] of [['needs','输入'],['limit','边界'],['review','复盘']]){
+      if(r[key]&&r[key]!=='无'){const p=el('p','');p.append(el('span',caption,'label'),r[key]);article.append(p)}
+    }
+    $('results').append(article);
+  }
+}
+function clear(){page=0;for(const id of ['q','role','stage'])$(id).value=''}
+function route(){
+  const part=location.hash.slice(1);
+  if(part==='filters')return;
+  clear();mode=Object.hasOwn(modes,part)?part:'all';
+  if(/^[CT]\d+$/.test(part))$('q').value=part;
+  draw();
+}
+for(const b of document.querySelectorAll('[data-view]'))b.onclick=()=>{if(location.hash==='#'+b.dataset.view)route();else location.hash=b.dataset.view};
+$('reset').onclick=()=>{location.hash='all';clear();mode='all';draw()};
+for(const id of ['q','role','stage'])$(id).oninput=()=>{page=0;draw()};
+for(const id of ['prev','next'])$(id).onclick=()=>{page+=id==='prev'?-1:1;draw();$('filters').scrollIntoView()};
+addEventListener('hashchange',route);route();
+</script>
+</body></html>

@@ -1,0 +1,2 @@
+unit rows 1458 min weight 4631837742 max weight 1000000000000
+largest row ratio rounded UP in 1e-10 units 14716875881 bound 14720000000

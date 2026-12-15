@@ -1,0 +1,13 @@
+histories checked for 1 all 16384 starts
+histories checked for 85 all 16384 starts
+histories checked for 27 all 16384 starts
+histories checked for 837799 all 16384 starts
+timeout results checked independently at L=14
+gate proof and five terminal labels checked
+g > 0.052893475660662215 and fast-clock bound checked
+success-conditioned entropy 14 0.955631208460272
+success-conditioned entropy 16 1.0018967115388184
+success-conditioned entropy 18 1.0361981896197254
+success-conditioned entropy 20 1.0567108658452908
+success-conditioned entropy 22 1.0694148164385775
+success-conditioned entropy 24 1.0773074896516144

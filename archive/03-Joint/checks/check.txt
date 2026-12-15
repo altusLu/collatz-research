@@ -1,0 +1,2 @@
+rho=0.965925826289068 tau=0.866025403784439 Gamma=60.4757195071384
+nonleaf tests=196276, positive raw mean increments=97044

@@ -1,0 +1,1 @@
+18 exceptional odd numbers checked. Total (A,L,n) cases = 390144

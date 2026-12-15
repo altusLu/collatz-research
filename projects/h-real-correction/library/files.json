@@ -1,0 +1,570 @@
+{
+  "format": "collatz-edition-1",
+  "snapshot": "2026-12-15",
+  "source_manifest_sha256": "80f4ff187b27b148185131837ca96b1daa761709f7f2a10196fe422812cf53a2",
+  "key": "H",
+  "name": "h-real-correction",
+  "title": "首次到 1 的实修正",
+  "tagline": "53 位覆盖、三进制势差表和严格小于主环一圈的上界",
+  "accent": "#276058",
+  "groups": [
+    {
+      "title": "修正上界",
+      "ids": [
+        "T552"
+      ]
+    },
+    {
+      "title": "势差与分档",
+      "ids": [
+        "T549",
+        "T550",
+        "T551"
+      ]
+    },
+    {
+      "title": "有限覆盖",
+      "ids": [
+        "T547",
+        "T548"
+      ]
+    }
+  ],
+  "primary": [
+    "T552",
+    "T549",
+    "T550",
+    "T551",
+    "T547",
+    "T548"
+  ],
+  "tracks": [
+    {
+      "id": "T552",
+      "status": "库内已推",
+      "claim": "XXIV 首次到达严格小于一圈　式 (1490)–(1492) 高处互异段修正小于 0.055703，首次到 1 的总修正小于 0.285664",
+      "needs": "无",
+      "limit": "主环每圈另增 ln(4/3)。",
+      "path": "24-Occupation/history-gap.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T551",
+      "review": "首达修正严格小于主环一圈，提供偏移敏感的分离间隔。",
+      "equations": "(1490)–(1492)",
+      "tier": "main",
+      "local": "assets/24-Occupation/history-gap.md"
+    },
+    {
+      "id": "T549",
+      "status": "库内已推",
+      "claim": "XXIV 奇输入的三进制势　式 (1481)–(1483) 沿相邻奇输入消去已付费用，只留同一余数两层势的增量",
+      "needs": "无",
+      "limit": "任意段可用，后续计数仍需互异。",
+      "path": "24-Occupation/history-potential.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T483",
+      "review": "将互异高段的修正转为三进制势差，不能重复按点求和。",
+      "equations": "(1481)–(1483)",
+      "tier": "main",
+      "local": "assets/24-Occupation/history-potential.md"
+    },
+    {
+      "id": "T550",
+      "status": "库内已推",
+      "claim": "XXIV 连续移动分档　式 (1484)–(1486) 每一个真实奇偶字和三进制余数共同指定的整类分档倒数和精确可算",
+      "needs": "无",
+      "limit": "辅助参数只用于选择分档。",
+      "path": "24-Occupation/history-phase.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T549",
+      "review": "分档积分给实际同余类的精确倒数计费，分档选择不产生独立性。",
+      "equations": "(1484)–(1486)",
+      "tier": "main",
+      "local": "assets/24-Occupation/history-phase.md"
+    },
+    {
+      "id": "T551",
+      "status": "库内已推",
+      "claim": "XXIV 势差和未来倒数　式 (1487)–(1489) 用三进制势差和完整字表同时上界高处互异路径修正",
+      "needs": "无",
+      "limit": "同一整数只能用一次。",
+      "path": "24-Occupation/history-grid.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T549",
+      "review": "势差与完整字同时控制整批高处互异访问，未控制回访。",
+      "equations": "(1487)–(1489)",
+      "tier": "main",
+      "local": "assets/24-Occupation/history-grid.md"
+    },
+    {
+      "id": "T547",
+      "status": "库内已推",
+      "claim": "XXIV 用相交抵偿时限　式 (1475)–(1477) 正号系统在 53 位以内有带常数的归纳时限，修正源最小值达到该半径",
+      "needs": "无",
+      "limit": "计算依赖 T548 的全量扫描。",
+      "path": "24-Occupation/dual-clock.md",
+      "relation": "单侧或另有条件",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T500",
+      "review": "以相遇支付53位以下的归纳时限，给最小修正源一个固定下界。",
+      "equations": "(1475)–(1477)",
+      "tier": "main",
+      "local": "assets/24-Occupation/dual-clock.md"
+    },
+    {
+      "id": "T548",
+      "status": "库内已推",
+      "claim": "XXIV 53 位全量核验　式 (1478)–(1480) 独立核对 9742586933225 个走查起点，额外环的最小长度至少 272500658",
+      "needs": "无",
+      "limit": "有限覆盖不能排除更长周期。",
+      "path": "24-Occupation/dual-sweep.md",
+      "relation": "其他",
+      "role": "有限核验",
+      "family": "—",
+      "reference": "T547",
+      "review": "给出完整范围的到达时限和快捷环长下界。外部覆盖与 Hercher 推论另列，可进一步改进环长，仍允许更长环。",
+      "equations": "(1478)–(1480)",
+      "tier": "main",
+      "local": "assets/24-Occupation/dual-sweep.md"
+    },
+    {
+      "id": "T127",
+      "status": "库内已推",
+      "claim": "XXIV 有限下降　式 (323)–(325) 用整数筛选覆盖正整数至 2 的 48 次幂",
+      "needs": "无",
+      "limit": "完整复算需要 C++。抽查摘要不等于复跑全部轨道。",
+      "path": "24-Occupation/cycles.md",
+      "relation": "其他",
+      "role": "有限核验",
+      "family": "—",
+      "reference": "T95",
+      "review": "给出48位覆盖，后由T548扩充，不能变成无穷层。",
+      "equations": "(323)–(324)",
+      "tier": "support",
+      "local": "assets/24-Occupation/cycles.md"
+    },
+    {
+      "id": "T128",
+      "status": "库内已推",
+      "claim": "XXIV 周期下界　式 (326)–(327) 由低位验证导出额外快捷周期至少 102225496 步",
+      "needs": "无",
+      "limit": "仅限制二次项系数，未排除更长周期。",
+      "path": "24-Occupation/cycles.md",
+      "relation": "单侧或另有条件",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T127",
+      "review": "把有限低区转成所有潜在周期的长度限制，系数仍可严格为正。",
+      "equations": "(326)–(327)",
+      "tier": "support",
+      "local": "assets/24-Occupation/cycles.md"
+    },
+    {
+      "id": "T129",
+      "status": "库内已推",
+      "claim": "XXIV 不重复段　式 (328)–(331) 用随高度变化的时间单射约束奇输入倒数和",
+      "needs": "无",
+      "limit": "不能重复计圈，T151 进一步收紧。",
+      "path": "24-Occupation/reciprocal.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T127",
+      "review": "用互异性控制整段实修正，可改进常数，却不能对回返重复用。",
+      "equations": "(328)–(331)",
+      "tier": "support",
+      "local": "assets/24-Occupation/reciprocal.md"
+    },
+    {
+      "id": "T144",
+      "status": "库内已推",
+      "claim": "XXIV 首次到达斜率　式 (376)–(378) 低位下降证书与高位修正合并给出首次到 1 的支集间隙",
+      "needs": "无",
+      "limit": "使用 T127。回返前缀必须先扣除。",
+      "path": "24-Occupation/primary.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T129",
+      "review": "将实修正估计落实为主根支集间隔，给矩逼近留下余量。",
+      "equations": "(376)–(378)",
+      "tier": "support",
+      "local": "assets/24-Occupation/primary.md"
+    },
+    {
+      "id": "T151",
+      "status": "库内已推",
+      "claim": "XXIV 高处倒数和　式 (394)–(398) 在 2 的 48 次幂以上互异段的对数修正小于 0.147",
+      "needs": "无",
+      "limit": "用凸性和向上取整的有理数网格，不能重复绕圈。",
+      "path": "24-Occupation/grid.md",
+      "relation": "其他",
+      "role": "部分估计或结构",
+      "family": "—",
+      "reference": "T129",
+      "review": "用确定性网格压低互异高段总修正，有限计算服务所有高段。",
+      "equations": "(394)–(398)",
+      "tier": "support",
+      "local": "assets/24-Occupation/grid.md"
+    },
+    {
+      "id": "T256",
+      "status": "库内已推",
+      "claim": "XXIV 48 位平方时限　式 (660)–(661) 全部起点至 2 的 48 次方均在档号平方加 45 步内到 1，统一不超过 2331 步",
+      "needs": "无",
+      "limit": "常数 45 在起点 27 取到，2331 是上界。",
+      "path": "24-Occupation/clock48.md",
+      "relation": "其他",
+      "role": "有限核验",
+      "family": "—",
+      "reference": "T127",
+      "review": "收紧48位已知区域内的到达时限，不可外推。",
+      "equations": "(660)–(661)",
+      "tier": "support",
+      "local": "assets/24-Occupation/clock48.md"
+    },
+    {
+      "id": "T545",
+      "status": "库内已推",
+      "claim": "XXIV 相邻行之差　式 (1469)–(1471) 证明低区相邻差的条件，77 个区间含多次有限越线",
+      "needs": "无",
+      "limit": "有限跨越不足以判定极限。",
+      "path": "24-Occupation/terminal-test.md",
+      "relation": "其他",
+      "role": "有限核验",
+      "family": "—",
+      "reference": "T544",
+      "review": "相邻差和越线限于核验区间，不能决定最终符号。",
+      "equations": "(1469)–(1471)",
+      "tier": "support",
+      "local": "assets/24-Occupation/terminal-test.md"
+    },
+    {
+      "id": "T120",
+      "status": "库内已推",
+      "claim": "XXIV 真实余数配对　式 (300)–(302) 给出正号最低正代表性质及配对常数的次乘上界",
+      "needs": "无",
+      "limit": "只把完整的前缀按字计数。",
+      "path": "24-Occupation/fibres.md",
+      "relation": "其他",
+      "role": "配套工具",
+      "family": "—",
+      "reference": "T111",
+      "review": "正代表整除和次乘界给可计算的三进制配对工具。",
+      "equations": "(300)–(302)",
+      "tier": "support",
+      "local": "assets/24-Occupation/fibres.md"
+    }
+  ],
+  "tests": [
+    "assets/24-Occupation/checks/cycles.py",
+    "assets/24-Occupation/checks/clock42.py",
+    "assets/24-Occupation/checks/clock48.py",
+    "assets/24-Occupation/checks/moments.py",
+    "assets/24-Occupation/checks/dual.py",
+    "assets/24-Occupation/checks/history.py",
+    "assets/extra.py"
+  ],
+  "lean": false,
+  "reader": {
+    "formulas": 879,
+    "blocks": 83,
+    "tags": 43,
+    "pages": 16
+  },
+  "files": [
+    {
+      "path": "CHECKS.md",
+      "bytes": 2959,
+      "sha256": "aaf8cb4fec434a70a480be1a5b9cbe411df2b4b74105fe6d53a39c78c7f471b4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2717,
+      "sha256": "295bb691f2cf97fc1a9f8eca09682953562cb214f9f299dc4898ef70871870b4"
+    },
+    {
+      "path": "TRACKS.md",
+      "bytes": 3551,
+      "sha256": "699795f5b18ccdac6861fd4d9a9ee1e1d08ae685dee063a7347d0b1a63982741"
+    },
+    {
+      "path": "assets/21-Clock/checks/trace.csv",
+      "bytes": 2232,
+      "sha256": "0cc768229e870f32ad3aab52a8dfd8559ed72985a105295ac08ca82bb5da6d71"
+    },
+    {
+      "path": "assets/24-Occupation/checks/clock42.cpp",
+      "bytes": 6095,
+      "sha256": "0b56e58ace1ccb2cff5d96063ba32d3a30e88ade2558581b1dad2a6a7a4d3729"
+    },
+    {
+      "path": "assets/24-Occupation/checks/clock42.csv",
+      "bytes": 1127,
+      "sha256": "5bbf6cba2b8d07d6c26dc0dd0583838676cb30725d95e431eaab65a98113f4dc"
+    },
+    {
+      "path": "assets/24-Occupation/checks/clock42.py",
+      "bytes": 9069,
+      "sha256": "b2cf78f138dacd53d69ab63cf8848afaa8a54c9432bd9aa1ff7cd46930d3c412"
+    },
+    {
+      "path": "assets/24-Occupation/checks/clock43.csv",
+      "bytes": 1093,
+      "sha256": "465b5c8ba1e523c0cd052c9f7798557b7b1b2745528a20b6ad60aaad1364f962"
+    },
+    {
+      "path": "assets/24-Occupation/checks/clock48.cpp",
+      "bytes": 7528,
+      "sha256": "90a40deda92e2112c2d2a221bc6a63a5e342570c08a79313f9146b6301380ac0"
+    },
+    {
+      "path": "assets/24-Occupation/checks/clock48.csv",
+      "bytes": 18302,
+      "sha256": "64e9fc1d8b07e4b8a8798033b2ab28629891b7acf9af092f1317be0af534b8a8"
+    },
+    {
+      "path": "assets/24-Occupation/checks/clock48.py",
+      "bytes": 6557,
+      "sha256": "b3d1ba0d6edc7c360abe5794fc240e94c6954a95a240333a82d07612ab358bf9"
+    },
+    {
+      "path": "assets/24-Occupation/checks/clock_count.cpp",
+      "bytes": 2067,
+      "sha256": "0c5a7969816e2b1fad946d0be327d8f62b4d8d940af25f80b75c824270de6931"
+    },
+    {
+      "path": "assets/24-Occupation/checks/clock_count.csv",
+      "bytes": 514,
+      "sha256": "f20012411bc31732b53eef789bc88215a7b720527f0a588af6eeb8fb674200eb"
+    },
+    {
+      "path": "assets/24-Occupation/checks/cycles.py",
+      "bytes": 6253,
+      "sha256": "a241780a64cdc91bd67e385de185c1b76d80751b5449becd7a50a77820c87cb0"
+    },
+    {
+      "path": "assets/24-Occupation/checks/descent.cpp",
+      "bytes": 5518,
+      "sha256": "3b3a4a32ee72dac2d246ab3c7fb3e0d383a12dd974cca41d394b0ee0df191c27"
+    },
+    {
+      "path": "assets/24-Occupation/checks/dual.cpp",
+      "bytes": 8134,
+      "sha256": "23131afb8036e8afaf807664738d475a6251c9e3b84ac83728367def78f1a7c5"
+    },
+    {
+      "path": "assets/24-Occupation/checks/dual.csv",
+      "bytes": 27855,
+      "sha256": "4eb216edcec5e734dc42149a5eb65ece63d2ccfd8ee7d749c1efa4ecc64a592f"
+    },
+    {
+      "path": "assets/24-Occupation/checks/dual.py",
+      "bytes": 9341,
+      "sha256": "d1aee89f8686acec399850e003ef67138063bbf0b8880345bf82de15895f8639"
+    },
+    {
+      "path": "assets/24-Occupation/checks/dual_count.cpp",
+      "bytes": 4759,
+      "sha256": "371afe5d4ee28f3dc8b2475c4f54419d906cf983e7a305af5c7b0af1bd63cc00"
+    },
+    {
+      "path": "assets/24-Occupation/checks/dual_count.csv",
+      "bytes": 2054,
+      "sha256": "e32824939abbf3e8f108800b253a2ce9f1cdc62bfae8d16e23f4a276ee0d945c"
+    },
+    {
+      "path": "assets/24-Occupation/checks/extend.cpp",
+      "bytes": 6711,
+      "sha256": "61de300c472c877ab04b6e6cf8076d773bc3d8a3b1bc7d759880ba135c9d23c6"
+    },
+    {
+      "path": "assets/24-Occupation/checks/first.csv",
+      "bytes": 5594,
+      "sha256": "073d7a3fe2938c633a535956ab943eba6eb9069047f99222f3896eb8ad99e690"
+    },
+    {
+      "path": "assets/24-Occupation/checks/flux.csv",
+      "bytes": 6721,
+      "sha256": "1ee447a295ab972bca36cd330b3ea1714cf3a6a7d592990cce4a95a4d9c36752"
+    },
+    {
+      "path": "assets/24-Occupation/checks/history.cpp",
+      "bytes": 2150,
+      "sha256": "2680fa6ac56c59c9d93f16ffc9008176453aa6823850ce53d4b9ff26649e0f1d"
+    },
+    {
+      "path": "assets/24-Occupation/checks/history.csv",
+      "bytes": 14472,
+      "sha256": "f8c8d8f81bf7552b1080ad981d91ec2d01e3d1da82c78a7506ae66926891e30e"
+    },
+    {
+      "path": "assets/24-Occupation/checks/history.py",
+      "bytes": 7170,
+      "sha256": "aa455c7874aad94f6a5ffde973510ff4d1ebc3315e11c14095f8b1ce30e48366"
+    },
+    {
+      "path": "assets/24-Occupation/checks/moments.cpp",
+      "bytes": 2484,
+      "sha256": "d37ca1366efbd17414c6dfe4c12968de3f31d3c13f65f3f067435e712d40979d"
+    },
+    {
+      "path": "assets/24-Occupation/checks/moments.csv",
+      "bytes": 27021,
+      "sha256": "fa53d489cf8d2b0b2bd38b055c9c416fadf78d9943a30e8456ac11f33d347cc3"
+    },
+    {
+      "path": "assets/24-Occupation/checks/moments.py",
+      "bytes": 7047,
+      "sha256": "fd05b4b638708a8c23ea963790f46d933c3e0e88fa946c6ef7cee6029b5ce93c"
+    },
+    {
+      "path": "assets/24-Occupation/checks/occupation.py",
+      "bytes": 6498,
+      "sha256": "cc63bfb6dc2b4e3863b05301cf2e9899f1bfad7feb9ede47d133f97bfc58e819"
+    },
+    {
+      "path": "assets/24-Occupation/checks/primary.cpp",
+      "bytes": 1346,
+      "sha256": "0bd7b2423004009edfb23826dd038ab35a1c3a45811e030d6947f13558dcbc94"
+    },
+    {
+      "path": "assets/24-Occupation/checks/primary.csv",
+      "bytes": 606,
+      "sha256": "c51a9f87b359e7be866ef103ae345d6733388891de8b0c032936a19c3c6d789d"
+    },
+    {
+      "path": "assets/24-Occupation/checks/range40.csv",
+      "bytes": 1956,
+      "sha256": "a7eeb82fad0ed6d10892ec1ebc0b201636f96806e22aeec004ec382455fb265e"
+    },
+    {
+      "path": "assets/24-Occupation/checks/range48.csv",
+      "bytes": 837,
+      "sha256": "a041e8eeddc92944d247f4fbca93aec1ebe79f1c88ae8a37876b15c6515c422a"
+    },
+    {
+      "path": "assets/24-Occupation/checks/records.py",
+      "bytes": 5584,
+      "sha256": "6e16c4a5e22d39f92a987ed894408610b80755140929ff5958b3b4595f7cbd25"
+    },
+    {
+      "path": "assets/24-Occupation/checks/sieve.cpp",
+      "bytes": 3716,
+      "sha256": "30da0a734d7593070e1d95123f0a9e4c791e7b1ed401c7ad8396bea6c969363e"
+    },
+    {
+      "path": "assets/24-Occupation/checks/sieve.csv",
+      "bytes": 702,
+      "sha256": "54f0327fbb9bd65e704da8f162939984ffbffab25db379a8dbbd64ce64fdef63"
+    },
+    {
+      "path": "assets/24-Occupation/checks/stopped.py",
+      "bytes": 6901,
+      "sha256": "6c6f8afee9263530cbe7c537aedec6431b4adc486e78482603b921037b37b35c"
+    },
+    {
+      "path": "assets/24-Occupation/checks/trit.py",
+      "bytes": 10178,
+      "sha256": "4aa59b3cbe983b6724f2e53b2a28f56d64c8ed7e2f29a7f043f030337f5a2b70"
+    },
+    {
+      "path": "assets/24-Occupation/clock48.md",
+      "bytes": 7255,
+      "sha256": "193bd319db832a399bae6b2d33db0e22a4872bb7e16643883dddf5c9e2af35b8"
+    },
+    {
+      "path": "assets/24-Occupation/cycles.md",
+      "bytes": 7159,
+      "sha256": "cc64f04b5f74d649b9b82e7c56a362d5f1ba0e1269a11873f957852eaa58b83a"
+    },
+    {
+      "path": "assets/24-Occupation/dual-clock.md",
+      "bytes": 3588,
+      "sha256": "c91db4996f26cb29c6f52f718ba05367a6d1269d8a9e1861fd821c44f6baba52"
+    },
+    {
+      "path": "assets/24-Occupation/dual-sweep.md",
+      "bytes": 6223,
+      "sha256": "cc697296498b088515631af9c70f21c99d7d4abf91915b40cbc71160dd819260"
+    },
+    {
+      "path": "assets/24-Occupation/fibres.md",
+      "bytes": 3728,
+      "sha256": "3c18f65991842e6e64dc56f791f831c80b3b1f479cf50a2ae6413a33fc9c1005"
+    },
+    {
+      "path": "assets/24-Occupation/grid.md",
+      "bytes": 4877,
+      "sha256": "8e3c6dd4824c933318575e4ec6c481a663b6b9987c1748a05f48df04fd94870f"
+    },
+    {
+      "path": "assets/24-Occupation/history-gap.md",
+      "bytes": 3934,
+      "sha256": "d7bb5e9a48110e503fdf5fea4a6cdc20041acb793949c836baaca7e876f24ad9"
+    },
+    {
+      "path": "assets/24-Occupation/history-grid.md",
+      "bytes": 3345,
+      "sha256": "d925c1ca8971e1de9d4fe4d7f27c9948110f14c9c9148273dbd5da141891f30a"
+    },
+    {
+      "path": "assets/24-Occupation/history-phase.md",
+      "bytes": 2697,
+      "sha256": "9364bb1d8958e248296b7c162a5e11fd5d218c1a8a92431134a907cb3888c355"
+    },
+    {
+      "path": "assets/24-Occupation/history-potential.md",
+      "bytes": 2762,
+      "sha256": "5fdb9dce3a94d070da47b39db011c65ac220c4e3d6ba17bdeb6e1b62f26944e1"
+    },
+    {
+      "path": "assets/24-Occupation/primary.md",
+      "bytes": 3126,
+      "sha256": "1fab9edb87e249a7151127d209d6dd0938fdbdec7e71a44d3191eb40fc9245d7"
+    },
+    {
+      "path": "assets/24-Occupation/reciprocal.md",
+      "bytes": 4724,
+      "sha256": "0a0cf0466a645d4a3ebd1e5bcdcbfad776735421bf0c4a86d03f46aa5569c797"
+    },
+    {
+      "path": "assets/24-Occupation/terminal-test.md",
+      "bytes": 2617,
+      "sha256": "b07bb7ac3a06454a110c37450597beeb517dbbd8f53a967adcd289c05328fea4"
+    },
+    {
+      "path": "assets/extra.py",
+      "bytes": 943,
+      "sha256": "2e4509c82db82768b4602cfc1bed7647f9a97e7092a0e979c8e77fe7f308deaf"
+    },
+    {
+      "path": "index.html",
+      "bytes": 512993,
+      "sha256": "cf01399a5ea2eef78f22412faba8b7d6e9741816daabc63d3c8ef8a9ba9dd3fe"
+    },
+    {
+      "path": "library/references.csv",
+      "bytes": 1484,
+      "sha256": "4d0752bed8ac98775fae6c75d1476e1f957b320a8c29d6ba2941360552b00f99"
+    },
+    {
+      "path": "library/sources.csv",
+      "bytes": 11243,
+      "sha256": "263d5adbfe09db6616933b33df30dc2f4726834cd070b9cf5d4f17635daa7602"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 5508,
+      "sha256": "fb8211a87f4d99c05f4ce4d748c2fe22e7fd4117d637630c37ead5b10ffc1e48"
+    }
+  ]
+}

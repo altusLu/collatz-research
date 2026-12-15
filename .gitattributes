@@ -1,0 +1,6 @@
+# Preserve the exact SHA-256 bytes of certificates and portable libraries.
+* -text
+*.pdf binary
+*.html linguist-generated=true
+**/library/files.json linguist-generated=true
+*.csv linguist-detectable=false

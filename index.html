@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>考拉兹研究 · 主线与八个专题</title>
+<style>
+:root{--ink:#142e36;--muted:#475f65;--line:#ccdad4;--paper:#f9faf6;--green:#115947;--leaf:#c8efc9;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{color:#8e3f24}a:focus-visible{outline:3px solid #dc803e;outline-offset:4px}header,main,footer{width:min(1140px,92%);margin:auto}
+header,footer,.top,.resources,article,.actions,.toc,.bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}header{padding:23px 0;font:600 14px var(--mono);letter-spacing:.08em}.brand{display:flex;align-items:center;gap:12px}.brand strong{font:bold 19px system-ui;letter-spacing:.12em}header nav{display:flex;gap:24px;font:15px system-ui}header a{text-decoration:none}
+.hero{position:relative;padding:34px 42px 36px;border-radius:6px;background:#0e4039;color:#f8f9ec;isolation:isolate;overflow:hidden}.hero svg{position:absolute;right:-15px;top:0;width:min(43%,465px);height:100%;z-index:-1}.hero p{max-width:660px;width:65%;margin:0 0 18px;color:#e3eee4}.kicker,.kind{font:600 13px var(--mono);letter-spacing:.13em}.kicker{color:var(--leaf)}h1,h2,h3,p{margin:0}h1{font:600 clamp(28px,3.5vw,44px)/1.35 Georgia,"Songti SC",SimSun,serif;margin:12px 0}.actions{justify-content:flex-start;gap:22px}.hero a{color:#ebfff0;font-weight:600}.hero a.start{background:var(--leaf);color:#0e4039;padding:9px 20px;border-radius:4px;text-decoration:none}.hero a.start:hover{background:white}
+.top{margin:30px 0 12px}.top h2{font-size:24px;letter-spacing:.035em}.top p,article p,.resources p,footer{font-size:14px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:42px}article{border-top:1px solid var(--line);padding:19px 0;flex-wrap:nowrap;align-items:flex-start;justify-content:flex-start;gap:18px}article>span{display:grid;place-items:center;min-width:39px;height:39px;background:#e7efea;color:var(--green);font:bold 21px Georgia,serif;border-radius:50%}article h3{font-size:18px;line-height:1.6}article h3 a{color:var(--ink);text-decoration:none}article h3 a:hover{color:#8e3f24;text-decoration:underline}article p{margin:4px 0 6px;line-height:1.7}.toc{font-size:14px;justify-content:flex-start;gap:6px 18px}
+.resources{border:1px solid #b7cec3;background:#eef4ed;padding:20px 26px;margin:14px 0 23px}.resources h2{font-size:18px}.resources p{margin-top:3px}footer{border-top:1px solid var(--line);padding:15px 0 34px;font-size:13px}.bottom{justify-content:flex-start}
+@media(max-width:780px){.grid{grid-template-columns:minmax(0,1fr)}.hero{padding:25px}.hero svg{opacity:.18;width:70%}.hero p{width:100%}header{padding:18px 0}.brand{font-size:11px}.brand strong{font-size:17px}.top{gap:4px}.toc{font-size:14px}article{gap:12px}.resources{padding:16px}.actions{gap:14px;font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg width="26" height="32" viewBox="0 0 26 32" aria-hidden="true"><path d="M13 30V16L3 6M13 16 23 6M13 16V2" stroke="#115947" stroke-width="2" fill="none"/><g fill="#115947"><circle cx="13" cy="29" r="3"/><circle cx="3" cy="6" r="2.6"/><circle cx="23" cy="6" r="2.6"/><circle cx="13" cy="3" r="2.6"/></g></svg><strong>考拉兹研究</strong> COLLATZ RESEARCH</div>
+<nav><a href="#studies">副产品专题</a><a href="archive/index.html">检索归档</a><a href="README.md">仓库说明</a></nav>
+</header>
+<main>
+<section class="hero">
+<svg aria-hidden="true" viewBox="0 0 440 280" fill="none">
+<g stroke="#84b297" stroke-width="1.5"><path d="M237 284V234L128 176V118L66 66V12M128 118 188 60V0M237 234 331 162V107L398 42V-6M331 107 273 60V0M128 176 30 130V90M331 162 414 136V91M188 60 224 28M66 66 28 28M398 42 364 8M273 60 245 35"/><path stroke-dasharray="3 6" opacity=".6" d="M20 235H427M20 175H427M20 116H427M20 59H427"/></g>
+<path d="M237 285V234L128 176V118L188 60V0" stroke="#c8efc9" stroke-width="3"/>
+<g fill="#c8efc9" stroke="#0e4039" stroke-width="3"><circle cx="237" cy="234" r="8"/><circle cx="128" cy="176" r="7"/><circle cx="128" cy="118" r="7"/><circle cx="188" cy="60" r="7"/><circle cx="331" cy="162" r="6"/><circle cx="331" cy="107" r="6"/><circle cx="273" cy="60" r="5"/><circle cx="66" cy="66" r="5"/><circle cx="398" cy="42" r="5"/></g>
+</svg>
+<div class="kicker">01 / MAIN &nbsp; · &nbsp; COLLATZ 主线</div>
+<h1>同一奇偶前缀下，轨道会汇合吗？</h1>
+<p>从奇偶字的有限恒等式出发，沿着分量标签与占有能量，追到式（221）尚缺的消失上界。主线选取 103 个编号，保留无条件核心与条件推进两条路径。</p>
+<div class="actions"><a class="start" href="projects/collatz-main/index.html">开始阅读主线 →</a><a href="projects/collatz-main/index.html#eq-221">直达式（221）</a><a href="archive/index.html#open">五项待证</a></div>
+</section>
+<section id="studies">
+<div class="top"><h2>副产品专题</h2><p>八个独立项目　·　A、B、C 附逐式审阅及文献比较</p></div>
+<div class="grid">
+<article><span>A</span><div><h3><a href="projects/a-inverse-moments/index.html">固定奇步数的逆树矩谱 ↗</a></h3><p>精确系数的线性区下界、近极大列与阈值平移。</p><div class="toc"><a href="projects/a-inverse-moments/index.html#review">审阅与反例</a><a href="projects/a-inverse-moments/index.html#bergman">Bergman 谱半径</a></div></div></article>
+<article><span>B</span><div><h3><a href="projects/b-primitive-sieve/index.html">两端同余与本原频率筛 ↗</a></h3><p>在相同快捷时限下比较持续未下降的整数计数。</p><div class="toc"><a href="projects/b-primitive-sieve/index.html#review">审阅与十块补算</a><a href="projects/b-primitive-sieve/index.html#eq-1542">T570 的三个界</a></div></div></article>
+<article><span>C</span><div><h3><a href="projects/c-ternary-carry/index.html">模 9 进位与固定奇步列 ↗</a></h3><p>保留相邻两位的进位，核查熵缺口与最小列下界。</p><div class="toc"><a href="projects/c-ternary-carry/index.html#review">审阅与衰减指数</a><a href="projects/c-ternary-carry/index.html#eq-1537">固定双重计数</a></div></div></article>
+<article><span>D</span><div><h3><a href="projects/d-first-entry/index.html">同窗首次进环与时钟差 ↗</a></h3><p>在同一窄区间比较首次进环时刻与错位配对。</p><div class="toc"><a href="projects/d-first-entry/index.html#eq-1549">错位配对</a></div></div></article>
+<article><span>E</span><div><h3><a href="projects/e-occupation-energy/index.html">真实整数的占有能量 ↗</a></h3><p>追踪截断、周期项和非周期项，保留有符号差值。</p></div></article>
+<article><span>F</span><div><h3><a href="projects/f-prefix-labels/index.html">长前缀与分量标签 ↗</a></h3><p>区分跨类波动与类内分歧，比较三种偏移。</p></div></article>
+<article><span>G</span><div><h3><a href="projects/g-offset-7237/index.html">正偏移 7237 的对照系统 ↗</a></h3><p>用两条实际周期检验模 4 记分和交替性质的限度。</p></div></article>
+<article><span>H</span><div><h3><a href="projects/h-real-correction/index.html">首次到 1 的实修正 ↗</a></h3><p>53 位覆盖、三进制势差表与历史证书的使用范围。</p></div></article>
+</div>
+</section>
+<section class="resources">
+<div><h2>历史归档　I–XXV</h2><p>回查 581 个结果编号，按作用筛选第 XXIV 轮的 453 项复盘。</p></div>
+<div class="toc"><a href="archive/index.html">检索全库</a><a href="archive/index.html#progress">判据取舍</a><a href="archive/10-Prefix/explore.html">前缀交互图</a></div>
+</section>
+</main>
+<footer><span>研究工作稿　·　2026-12-15　·　尚未解决考拉兹猜想</span><div class="bottom"><a href="scripts/README.md">复算方法</a><a href="SECURITY.md">发布检查</a></div></footer>
+</body>
+</html>
