@@ -1,6 +1,6 @@
 # Collatz Research · 考拉兹研究
 
-本库研究具有相同长奇偶前缀的整数能否在后续轨道中充分汇合。**式（221）的消失上界仍待证明，考拉兹猜想尚未解决。** 下列子项目各有自己的手稿、数据、核验程序与离线阅读器。
+本库为Aiformath娱乐项目，利用Astra和neon研究具有相同长奇偶前缀的整数能否在后续轨道中充分汇合。**考拉兹猜想尚未解决。** 下列子项目各有自己的手稿、数据、核验程序与离线阅读器。
 
 [主线导读](projects/collatz-main/README.md) · [式（221）原文](projects/collatz-main/assets/22-Balance/limits.md) · [历史双轨清单](archive/TRACKS.md) · [复核与打包](scripts/README.md) · [公开范围与安全检查](SECURITY.md)
 
